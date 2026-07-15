@@ -1,0 +1,2136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Кристина Гегелия — Community Lead & Systems Designer</title>
+<meta name="description" content="Кристина Гегелия — Community Lead, Systems Designer, Executive Advisor. 17 лет опыта в Community Leadership и Ecosystem Design.">
+<meta name="keywords" content="Community Lead, Systems Designer, Organizational Development, Ecosystem Design, Community Leadership, Executive Advisor, Кристина Гегелия">
+<meta name="author" content="Кристина Гегелия">
+
+<meta property="og:title" content="Кристина Гегелия — Community Lead & Systems Designer">
+<meta property="og:description" content="17 лет опыта в Community Leadership и Ecosystem Design.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Кристина Гегелия / Kristina Gegelia",
+  "jobTitle": "Community Lead & Systems Designer",
+  "email": "mailto:kris.workhard@gmail.com",
+  "telephone": "+79990238238",
+  "address": {"@type": "PostalAddress", "addressCountry": "RU", "addressLocality": "Москва"},
+  "knowsLanguage": ["Russian", "English"],
+  "sameAs": ["https://t.me/octaviachi", "https://www.linkedin.com/in/kristoshristos"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#050505;
+    --bg-2:#0c0c0c;
+    --surface:#111;
+    --surface-2:#161616;
+    --line:rgba(255,255,255,0.08);
+    --text:#f5f5f5;
+    --muted:#8a8a8a;
+    --acid-y:#e6ff00;
+    --acid-g:#39ff14;
+    --glow-y:rgba(230,255,0,0.35);
+    --glow-g:rgba(57,255,20,0.35);
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Montserrat',sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    font-weight:400;
+    line-height:1.5;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  body::before{
+    content:"";
+    position:fixed;inset:0;
+    background:
+      radial-gradient(circle at 15% 20%, var(--glow-y) 0%, transparent 40%),
+      radial-gradient(circle at 85% 70%, var(--glow-g) 0%, transparent 45%);
+    opacity:0.25;
+    pointer-events:none;
+    z-index:0;
+  }
+
+  a{color:inherit;text-decoration:none}
+
+  .container{
+    max-width:1440px;
+    margin:0 auto;
+    padding:0 32px;
+    position:relative;
+    z-index:1;
+  }
+
+  /* NAV */
+  nav{
+    position:fixed;top:0;left:0;right:0;
+    z-index:100;
+    padding:20px 32px;
+    backdrop-filter:blur(20px);
+    background:rgba(5,5,5,0.7);
+    border-bottom:1px solid var(--line);
+  }
+  nav .nav-inner{
+    max-width:1440px;margin:0 auto;
+    display:flex;justify-content:space-between;align-items:center;
+    gap:24px;
+  }
+  .logo{
+    font-weight:900;
+    font-size:13px;
+    letter-spacing:0.08em;
+    text-transform:uppercase;
+    display:flex;align-items:center;gap:10px;
+    cursor:pointer;
+    transition:color .2s;
+    padding:8px 16px;
+    border:1px solid var(--acid-y);
+    border-radius:100px;
+    color:var(--acid-y);
+    background:rgba(230,255,0,0.04);
+  }
+  .logo:hover{
+    color:#000;
+    background:var(--acid-y);
+    box-shadow:0 0 24px var(--glow-y);
+  }
+  .logo-dot{
+    width:8px;height:8px;border-radius:50%;
+    background:var(--acid-y);
+    box-shadow:0 0 12px var(--glow-y);
+    animation:pulse 2s infinite;
+    flex-shrink:0;
+  }
+  .logo:hover .logo-dot{background:#000}
+  @keyframes pulse{
+    0%,100%{opacity:1;transform:scale(1)}
+    50%{opacity:0.6;transform:scale(1.2)}
+  }
+  .nav-links{display:flex;gap:32px;list-style:none}
+  .nav-links a{
+    font-size:13px;font-weight:500;
+    color:var(--muted);
+    text-transform:uppercase;letter-spacing:0.1em;
+    transition:color .2s;
+  }
+  .nav-links a:hover{color:var(--acid-y)}
+
+  .nav-right{display:flex;align-items:center;gap:16px}
+
+  .lang-toggle{
+    display:flex;
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:100px;
+    padding:4px;
+    gap:2px;
+  }
+  .lang-toggle button{
+    background:transparent;
+    border:none;
+    color:var(--muted);
+    font-family:'Montserrat',sans-serif;
+    font-size:12px;
+    font-weight:700;
+    padding:6px 12px;
+    border-radius:100px;
+    cursor:pointer;
+    letter-spacing:0.1em;
+    transition:all .2s;
+  }
+  .lang-toggle button.active{
+    background:var(--acid-y);
+    color:#000;
+    box-shadow:0 0 12px var(--glow-y);
+  }
+  .lang-toggle button:hover:not(.active){color:var(--text)}
+
+  .nav-cta{
+    padding:10px 20px;
+    background:var(--acid-y);color:#000;
+    font-weight:700;font-size:13px;
+    border-radius:100px;
+    text-transform:uppercase;letter-spacing:0.08em;
+    transition:all .2s;
+  }
+  .nav-cta:hover{
+    background:var(--acid-g);
+    box-shadow:0 0 30px var(--glow-g);
+  }
+
+  /* HERO */
+  .hero{
+    min-height:100vh;
+    padding:140px 0 80px;
+    display:flex;flex-direction:column;justify-content:center;
+    position:relative;
+  }
+  .hero h1{
+    font-size:clamp(48px,9vw,160px);
+    font-weight:900;
+    line-height:0.9;
+    letter-spacing:-0.04em;
+    margin-bottom:32px;
+    text-transform:uppercase;
+  }
+  .hero h1 .accent-y{color:var(--acid-y);text-shadow:0 0 40px var(--glow-y)}
+  .hero h1 .accent-g{color:var(--acid-g);text-shadow:0 0 40px var(--glow-g)}
+  .hero-sub{
+    font-size:clamp(20px,2.2vw,32px);
+    font-weight:500;
+    max-width:900px;
+    margin-bottom:48px;
+    color:var(--text);
+    letter-spacing:-0.01em;
+  }
+  .hero-sub .hl{color:var(--acid-y)}
+  .hero-meta{
+    display:flex;flex-wrap:wrap;gap:32px;
+    padding-top:32px;
+    border-top:1px solid var(--line);
+  }
+  .hero-meta-item{
+    display:flex;flex-direction:column;gap:4px;
+  }
+  .hero-meta-label{
+    font-size:11px;text-transform:uppercase;letter-spacing:0.15em;
+    color:var(--muted);font-weight:600;
+  }
+  .hero-meta-value{
+    font-size:16px;font-weight:600;
+  }
+
+  /* STATS BENTO */
+  .section{padding:120px 0;position:relative}
+  .section-head{
+    display:flex;align-items:flex-end;justify-content:space-between;
+    margin-bottom:64px;
+    gap:32px;flex-wrap:wrap;
+  }
+  .section-title{
+    font-size:clamp(36px,5vw,72px);
+    font-weight:800;
+    line-height:1;
+    letter-spacing:-0.03em;
+    text-transform:uppercase;
+  }
+  .section-title .accent{color:var(--acid-g)}
+  .section-num{
+    font-size:13px;font-weight:700;
+    color:var(--acid-y);
+    letter-spacing:0.2em;
+    text-transform:uppercase;
+  }
+
+  .bento{
+    display:grid;
+    grid-template-columns:repeat(12,1fr);
+    gap:16px;
+  }
+  .bento-card{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:24px;
+    padding:32px;
+    position:relative;
+    overflow:hidden;
+    transition:all .3s;
+  }
+  .bento-card:hover{
+    border-color:var(--acid-y);
+    transform:translateY(-4px);
+  }
+  .bento-card::before{
+    content:"";position:absolute;inset:0;
+    background:radial-gradient(circle at var(--mx,50%) var(--my,50%), rgba(230,255,0,0.08), transparent 50%);
+    opacity:0;transition:opacity .3s;
+    pointer-events:none;
+  }
+  .bento-card:hover::before{opacity:1}
+
+  .stat-big{
+    font-size:clamp(48px,7vw,96px);
+    font-weight:900;
+    line-height:1;
+    letter-spacing:-0.04em;
+    margin-bottom:12px;
+  }
+  .stat-big.y{color:var(--acid-y)}
+  .stat-big.g{color:var(--acid-g)}
+  .stat-label{
+    font-size:14px;font-weight:500;
+    color:var(--muted);
+    line-height:1.4;
+  }
+  .b-hero{grid-column:span 5;min-height:280px}
+  .b-hero-2{grid-column:span 4;min-height:280px}
+  .b-hero-3{grid-column:span 3;min-height:280px}
+  .b-std{grid-column:span 4;min-height:240px}
+
+  /* ABOUT */
+  .about-text{
+    font-size:clamp(18px,1.6vw,22px);
+    line-height:1.6;
+    font-weight:400;
+    max-width:1100px;
+  }
+  .about-text p + p{margin-top:24px}
+  .about-text strong{color:var(--acid-y);font-weight:700}
+  .about-text em{color:var(--acid-g);font-style:normal;font-weight:600}
+
+  .skills-wrap{
+    display:flex;flex-wrap:wrap;gap:12px;
+    margin-top:48px;
+  }
+  .skill-tag{
+    padding:12px 20px;
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:100px;
+    font-size:14px;font-weight:500;
+    transition:all .2s;
+    cursor:default;
+  }
+  .skill-tag:hover{
+    background:var(--acid-y);color:#000;
+    border-color:var(--acid-y);
+    transform:translateY(-2px);
+    box-shadow:0 8px 24px var(--glow-y);
+  }
+  .skill-tag.alt:hover{
+    background:var(--acid-g);
+    border-color:var(--acid-g);
+    box-shadow:0 8px 24px var(--glow-g);
+  }
+
+  /* EXPERIENCE GRID 3x4 */
+  .exp-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:16px;
+  }
+  .exp-item{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:20px;
+    overflow:hidden;
+    transition:all .3s;
+    cursor:pointer;
+    position:relative;
+    display:flex;
+    flex-direction:column;
+  }
+  .exp-item:hover{
+    border-color:var(--acid-y);
+  }
+  .exp-item.expanded{
+    grid-column:1 / -1;
+    border-color:var(--acid-g);
+    box-shadow:0 0 40px rgba(57,255,20,0.08);
+  }
+  .exp-head{
+    padding:28px 24px;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    position:relative;
+    flex:1;
+    min-height:200px;
+  }
+  .exp-date{
+    font-size:12px;font-weight:600;
+    color:var(--acid-y);
+    text-transform:uppercase;letter-spacing:0.1em;
+  }
+  .exp-main{
+    display:flex;flex-direction:column;gap:6px;
+    flex:1;
+  }
+  .exp-title{
+    font-size:clamp(18px,1.6vw,22px);
+    font-weight:800;
+    line-height:1.15;
+    letter-spacing:-0.02em;
+  }
+  .exp-company{
+    font-size:13px;font-weight:500;
+    color:var(--muted);
+    margin-top:auto;
+  }
+  .exp-location{
+    font-size:12px;font-weight:500;
+    color:var(--muted);
+    margin-top:8px;
+  }
+  .exp-toggle{
+    position:absolute;
+    right:20px;top:20px;
+    width:32px;height:32px;
+    border-radius:50%;
+    background:var(--surface-2);
+    border:1px solid var(--line);
+    display:flex;align-items:center;justify-content:center;
+    color:var(--acid-g);
+    font-size:16px;font-weight:700;
+    transition:all .3s;
+  }
+  .exp-item.expanded .exp-toggle{
+    background:var(--acid-g);
+    color:#000;
+    transform:rotate(45deg);
+  }
+  .exp-item.expanded .exp-head{
+    flex-direction:row;
+    align-items:center;
+    gap:32px;
+    padding:32px 40px;
+    min-height:auto;
+  }
+  .exp-item.expanded .exp-date{
+    flex-shrink:0;
+    min-width:220px;
+  }
+  .exp-item.expanded .exp-main{
+    flex:1;
+  }
+  .exp-item.expanded .exp-company{
+    margin-top:4px;
+  }
+  .exp-item.expanded .exp-location{
+    position:absolute;
+    right:70px;top:50%;
+    transform:translateY(-50%);
+    margin-top:0;
+    text-align:right;
+    max-width:280px;
+  }
+
+  .exp-body{
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .5s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .exp-item.expanded .exp-body{
+    max-height:5000px;
+  }
+  .exp-body-inner{
+    padding:0 40px 40px;
+    border-top:1px solid var(--line);
+  }
+  .exp-desc{
+    font-size:15px;
+    color:var(--muted);
+    line-height:1.6;
+    margin:24px 0;
+    max-width:900px;
+  }
+  .exp-bullets{
+    list-style:none;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:16px 32px;
+    margin-bottom:32px;
+  }
+  .exp-bullets li{
+    font-size:14px;line-height:1.6;
+    padding-left:24px;
+    position:relative;
+    color:var(--text);
+  }
+  .exp-bullets li::before{
+    content:"";
+    position:absolute;left:0;top:10px;
+    width:8px;height:8px;
+    background:var(--acid-g);
+    border-radius:2px;
+    box-shadow:0 0 8px var(--glow-g);
+  }
+  .exp-bullets li:nth-child(even)::before{background:var(--acid-y);box-shadow:0 0 8px var(--glow-y)}
+
+  .core-competencies{
+    margin-top:24px;
+    padding:24px 28px;
+    background:var(--bg-2);
+    border:1px solid var(--line);
+    border-radius:16px;
+    border-left:3px solid var(--acid-g);
+  }
+  .core-title{
+    font-size:12px;font-weight:700;
+    color:var(--acid-g);
+    text-transform:uppercase;letter-spacing:0.15em;
+    margin-bottom:16px;
+    display:flex;align-items:center;gap:8px;
+  }
+  .core-title::before{
+    content:"◆";color:var(--acid-y);
+  }
+  .core-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+  }
+  .core-group h4{
+    font-size:13px;font-weight:700;
+    color:var(--acid-y);
+    margin-bottom:8px;
+    text-transform:uppercase;letter-spacing:0.05em;
+  }
+  .core-group p{
+    font-size:13px;line-height:1.5;
+    color:var(--text);
+  }
+
+  /* MEDIA & PUBLICATIONS */
+  .media-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:24px;
+  }
+  .media-card{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:20px;
+    padding:28px;
+    transition:all .3s;
+    display:flex;
+    flex-direction:column;
+    gap:16px;
+  }
+  .media-card:hover{
+    border-color:var(--acid-y);
+    transform:translateY(-6px);
+    box-shadow:0 16px 40px rgba(230,255,0,0.1);
+  }
+  .media-icon{
+    width:48px;height:48px;
+    border-radius:12px;
+    background:var(--acid-y);
+    display:flex;align-items:center;justify-content:center;
+    font-size:24px;
+    flex-shrink:0;
+  }
+  .media-card:nth-child(even) .media-icon{
+    background:var(--acid-g);
+  }
+  .media-title{
+    font-size:16px;
+    font-weight:700;
+    line-height:1.3;
+    letter-spacing:-0.01em;
+  }
+  .media-desc{
+    font-size:14px;
+    color:var(--muted);
+    line-height:1.5;
+    flex:1;
+  }
+  .media-link{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    padding:10px 16px;
+    background:var(--bg-2);
+    border-radius:100px;
+    font-size:13px;
+    font-weight:600;
+    color:var(--acid-y);
+    text-decoration:none;
+    transition:all .2s;
+    margin-top:auto;
+  }
+  .media-link:hover{
+    background:var(--acid-y);
+    color:#000;
+  }
+  .media-card:nth-child(even) .media-link{
+    color:var(--acid-g);
+  }
+  .media-card:nth-child(even) .media-link:hover{
+    background:var(--acid-g);
+  }
+
+  /* EDUCATION — HIGHER (single row) */
+  .edu-higher{
+    margin-bottom:80px;
+    padding-bottom:48px;
+    border-bottom:1px solid var(--line);
+  }
+  .edu-subtitle{
+    font-size:12px;
+    text-transform:uppercase;
+    letter-spacing:0.2em;
+    color:var(--acid-g);
+    font-weight:700;
+    margin-bottom:32px;
+    display:flex;
+    align-items:center;
+    gap:12px;
+  }
+  .edu-subtitle::before{
+    content:"◆";color:var(--acid-y);
+  }
+  .edu-higher-list{
+    display:flex;
+    flex-wrap:wrap;
+    gap:24px 56px;
+    align-items:center;
+  }
+  .edu-higher-item{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    padding:16px 24px;
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:16px;
+    border-left:3px solid var(--acid-y);
+    transition:all .3s;
+  }
+  .edu-higher-item:nth-child(2){
+    border-left-color:var(--acid-g);
+  }
+  .edu-higher-item:hover{
+    transform:translateX(6px);
+    border-color:var(--acid-y);
+  }
+  .edu-higher-item:nth-child(2):hover{
+    border-color:var(--acid-g);
+  }
+  .edu-year-big{
+    font-size:clamp(28px, 3vw, 44px);
+    font-weight:900;
+    color:var(--acid-y);
+    letter-spacing:-0.03em;
+    line-height:1;
+  }
+  .edu-higher-item:nth-child(2) .edu-year-big{
+    color:var(--acid-g);
+  }
+  .edu-sep{
+    color:var(--muted);
+    font-size:28px;
+    font-weight:300;
+  }
+  .edu-title-big{
+    font-size:clamp(16px, 1.4vw, 20px);
+    font-weight:600;
+    line-height:1.25;
+    letter-spacing:-0.01em;
+  }
+
+  /* QUALIFICATIONS — HORIZONTAL TIMELINE */
+  .qual-timeline{
+    display:grid;
+    grid-template-columns:repeat(4, 1fr);
+    gap:48px 16px;
+    position:relative;
+    padding-top:48px;
+  }
+  .qual-timeline::before{
+    content:"";
+    position:absolute;
+    top:18px;
+    left:0;
+    right:0;
+    height:2px;
+    background:linear-gradient(to right, var(--acid-y), var(--acid-g), var(--acid-y));
+    opacity:0.5;
+    z-index:1;
+  }
+  .qual-card{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-left:3px solid var(--acid-g);
+    border-radius:14px;
+    padding:24px 22px;
+    transition:all .3s;
+    position:relative;
+    overflow:visible;
+    min-height:140px;
+    display:flex;
+    flex-direction:column;
+  }
+  .qual-card:nth-child(even){
+    border-left-color:var(--acid-y);
+  }
+  .qual-card::before{
+    content:"";
+    position:absolute;
+    top:-40px;
+    left:22px;
+    width:14px;
+    height:14px;
+    border-radius:50%;
+    background:var(--acid-g);
+    box-shadow:0 0 16px var(--glow-g);
+    z-index:2;
+    border:2px solid var(--bg);
+    transition:all .3s;
+  }
+  .qual-card:nth-child(even)::before{
+    background:var(--acid-y);
+    box-shadow:0 0 16px var(--glow-y);
+  }
+  .qual-card::after{
+    content:"";
+    position:absolute;
+    top:-28px;
+    left:28px;
+    width:2px;
+    height:28px;
+    background:linear-gradient(to bottom, var(--acid-g), transparent);
+    opacity:0.5;
+  }
+  .qual-card:nth-child(even)::after{
+    background:linear-gradient(to bottom, var(--acid-y), transparent);
+  }
+  .qual-card:hover{
+    transform:translateY(-6px);
+    border-color:var(--acid-y);
+    box-shadow:0 16px 40px rgba(230, 255, 0, 0.1);
+  }
+  .qual-card:nth-child(even):hover{
+    border-color:var(--acid-g);
+    box-shadow:0 16px 40px rgba(57, 255, 20, 0.1);
+  }
+  .qual-card:hover::before{
+    transform:scale(1.3);
+  }
+  .qual-year{
+    font-size:clamp(28px, 2.8vw, 38px);
+    font-weight:900;
+    color:var(--acid-g);
+    letter-spacing:-0.03em;
+    line-height:1;
+    margin-bottom:14px;
+  }
+  .qual-card:nth-child(even) .qual-year{
+    color:var(--acid-y);
+  }
+  .qual-title{
+    font-size:15px;
+    font-weight:600;
+    line-height:1.3;
+    letter-spacing:-0.01em;
+  }
+
+  /* CONTACT */
+  .contact{
+    padding:120px 0 80px;
+    text-align:center;
+    position:relative;
+  }
+  .contact h2{
+    font-size:clamp(48px,8vw,128px);
+    font-weight:900;
+    line-height:0.95;
+    letter-spacing:-0.04em;
+    text-transform:uppercase;
+    margin-bottom:48px;
+  }
+  .contact h2 .accent{color:var(--acid-g)}
+  .contact-links{
+    display:flex;flex-wrap:wrap;justify-content:center;gap:16px;
+    margin-bottom:48px;
+  }
+  .contact-link{
+    padding:20px 32px;
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:100px;
+    font-size:15px;font-weight:600;
+    display:inline-flex;align-items:center;gap:12px;
+    transition:all .2s;
+  }
+  .contact-link:hover{
+    background:var(--acid-y);color:#000;
+    border-color:var(--acid-y);
+    box-shadow:0 0 40px var(--glow-y);
+    transform:translateY(-2px);
+  }
+  .contact-link.green:hover{
+    background:var(--acid-g);
+    border-color:var(--acid-g);
+    box-shadow:0 0 40px var(--glow-g);
+  }
+  .contact-link.blue:hover{
+    background:#0a66c2;
+    border-color:#0a66c2;
+    color:#fff;
+    box-shadow:0 0 40px rgba(10,102,194,0.4);
+  }
+
+  .mobility{
+    display:inline-flex;
+    align-items:center;
+    gap:16px;
+    padding:20px 36px;
+    background:linear-gradient(135deg, rgba(230,255,0,0.06) 0%, rgba(57,255,20,0.06) 100%);
+    border:1px solid var(--acid-y);
+    border-radius:100px;
+    font-size:clamp(14px, 1.3vw, 18px);
+    font-weight:700;
+    letter-spacing:0.02em;
+    color:var(--text);
+    text-transform:uppercase;
+    position:relative;
+    overflow:hidden;
+  }
+  .mobility::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(90deg, transparent, rgba(230,255,0,0.15), transparent);
+    transform:translateX(-100%);
+    animation:shine 4s infinite;
+  }
+  @keyframes shine{
+    0%,100%{transform:translateX(-100%)}
+    50%{transform:translateX(100%)}
+  }
+  .mobility-icon{
+    width:10px;height:10px;border-radius:50%;
+    background:var(--acid-g);
+    box-shadow:0 0 12px var(--glow-g);
+    animation:pulse 2s infinite;
+    flex-shrink:0;
+  }
+  .mobility-divider{
+    color:var(--acid-y);
+    font-weight:300;
+  }
+  .mobility .hl{
+    color:var(--acid-y);
+  }
+
+  footer{
+    padding:32px 0;
+    border-top:1px solid var(--line);
+    text-align:center;
+    font-size:13px;
+    color:var(--muted);
+  }
+
+  /* RESPONSIVE */
+  @media (max-width:1100px){
+    .exp-grid{grid-template-columns:repeat(2,1fr)}
+    .media-grid{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:1024px){
+    .bento > *{grid-column:span 6 !important}
+    .qual-timeline{grid-template-columns:repeat(3,1fr)}
+  }
+  @media (max-width:768px){
+    .qual-timeline{grid-template-columns:repeat(2,1fr)}
+    .mobility{
+      flex-wrap:wrap;
+      justify-content:center;
+      padding:18px 24px;
+      text-align:center;
+    }
+  }
+  @media (max-width:640px){
+    .container{padding:0 20px}
+    nav{padding:16px 20px}
+    .nav-links{display:none}
+    .logo{font-size:11px;padding:6px 12px}
+    .bento > *{grid-column:span 12 !important}
+    .section{padding:80px 0}
+    .exp-grid{grid-template-columns:1fr}
+    .media-grid{grid-template-columns:1fr}
+    .exp-head{padding:24px 20px;min-height:auto}
+    .exp-body-inner{padding:0 20px 28px}
+    .exp-bullets{grid-template-columns:1fr}
+    .hero{padding:110px 0 60px}
+    .exp-toggle{right:16px;top:16px}
+    .exp-item.expanded .exp-head{
+      flex-direction:column;
+      align-items:flex-start;
+      padding:24px 20px;
+      gap:12px;
+    }
+    .exp-item.expanded .exp-location{
+      position:static;
+      transform:none;
+      text-align:left;
+      max-width:100%;
+    }
+    .edu-higher-list{gap:16px}
+    .edu-higher-item{padding:14px 18px;gap:12px;width:100%}
+    .edu-sep{display:none}
+    .qual-timeline{
+      grid-template-columns:1fr;
+      padding-top:0;
+      padding-left:40px;
+      gap:24px;
+    }
+    .qual-timeline::before{
+      top:0;bottom:0;
+      left:12px;right:auto;
+      width:2px;height:100%;
+      background:linear-gradient(to bottom, var(--acid-y), var(--acid-g), transparent);
+    }
+    .qual-card::before{
+      top:24px;left:-34px;
+    }
+    .qual-card::after{
+      top:30px;left:-22px;
+      width:22px;height:2px;
+      background:linear-gradient(to right, var(--acid-g), transparent);
+    }
+    .qual-card:nth-child(even)::after{
+      background:linear-gradient(to right, var(--acid-y), transparent);
+    }
+  }
+
+  .reveal{
+    opacity:0;
+    transform:translateY(30px);
+    transition:opacity .8s, transform .8s;
+  }
+  .reveal.visible{
+    opacity:1;
+    transform:translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="#contact" class="logo">
+      <span class="logo-dot"></span>
+      <span data-i18n="logo">ВАШ ЛУЧШИЙ ВЫБОР</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about" data-i18n="nav.about">О себе</a></li>
+      <li><a href="#impact" data-i18n="nav.impact">Результаты</a></li>
+      <li><a href="#experience" data-i18n="nav.experience">Опыт</a></li>
+      <li><a href="#media" data-i18n="nav.media">Публикации</a></li>
+      <li><a href="#education" data-i18n="nav.education">Образование</a></li>
+    </ul>
+    <div class="nav-right">
+      <div class="lang-toggle" role="tablist" aria-label="Language">
+        <button type="button" data-lang="ru" class="active" aria-pressed="true">RU</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a href="#contact" class="nav-cta" data-i18n="nav.contact">Связаться</a>
+    </div>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <div class="reveal">
+      <h1>
+        <span class="accent-y" data-i18n="hero.firstName">Кристина</span><br>
+        <span class="accent-g" data-i18n="hero.lastName">Гегелия</span><br>
+        <span style="font-size:0.5em;font-weight:700;letter-spacing:-0.02em" data-i18n="hero.role">Community Lead & Systems Designer</span>
+      </h1>
+      <p class="hero-sub">
+        <span data-i18n="hero.sub">Строю и масштабирую сообщества, образовательные программы и корпоративные сети: от локальных команд до международных платформ.</span> <span class="hl" data-i18n="hero.sub.hl">17 лет опыта</span> <span data-i18n="hero.sub2">в Community Leadership и Ecosystem Design.</span>
+      </p>
+      <div class="hero-meta">
+        <div class="hero-meta-item">
+          <span class="hero-meta-label" data-i18n="meta.location">Локация</span>
+          <span class="hero-meta-value" data-i18n="meta.location.value">Москва, Россия</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="hero-meta-label" data-i18n="meta.format">Формат</span>
+          <span class="hero-meta-value" data-i18n="meta.format.value">Удалённо · Гибрид</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="hero-meta-label" data-i18n="meta.employment">Тип занятости</span>
+          <span class="hero-meta-value" data-i18n="meta.employment.value">Полная | Проектная</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="hero-meta-label" data-i18n="meta.languages">Языки</span>
+          <span class="hero-meta-value" data-i18n="meta.languages.value">Русский · English C1</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="impact">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-num" data-i18n="impact.num">01 / Impact & Scale</div>
+        <h2 class="section-title"><span data-i18n="impact.title1">Цифры,</span><br><span data-i18n="impact.title2">которые </span><span class="accent" data-i18n="impact.title3">говорят</span></h2>
+      </div>
+    </div>
+
+    <div class="bento">
+      <div class="bento-card b-hero reveal">
+        <div class="stat-big y">17</div>
+        <div class="stat-label" data-i18n="impact.b1">лет в Community Leadership и Ecosystem Design</div>
+      </div>
+      <div class="bento-card b-hero-2 reveal">
+        <div class="stat-big g">20+</div>
+        <div class="stat-label" data-i18n="impact.b2">community-менеджеров в лидировании</div>
+      </div>
+      <div class="bento-card b-hero-3 reveal">
+        <div class="stat-big y">25+</div>
+        <div class="stat-label" data-i18n="impact.b3">стран присутствия B2B/B2C экосистемы</div>
+      </div>
+
+      <div class="bento-card b-std reveal">
+        <div class="stat-big g">160+</div>
+        <div class="stat-label" data-i18n="impact.b4">сотрудников в управлении</div>
+      </div>
+      <div class="bento-card b-std reveal">
+        <div class="stat-big y">200+</div>
+        <div class="stat-label" data-i18n="impact.b5">корпоративных клиентов в портфеле</div>
+      </div>
+      <div class="bento-card b-std reveal">
+        <div class="stat-big g">3000+</div>
+        <div class="stat-label" data-i18n="impact.b6">часов C-level коучинга</div>
+      </div>
+
+      <div class="bento-card b-std reveal">
+        <div class="stat-big y">7,500+</div>
+        <div class="stat-label" data-i18n="impact.b7">студентов в EdTech</div>
+      </div>
+      <div class="bento-card b-std reveal">
+        <div class="stat-big g">16,000+</div>
+        <div class="stat-label" data-i18n="impact.b8">выпускников авторских программ</div>
+      </div>
+      <div class="bento-card b-std reveal">
+        <div class="stat-big y">35,000+</div>
+        <div class="stat-label" data-i18n="impact.b9">участников — в образовательных системах</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-num" data-i18n="about.num">02 / About</div>
+        <h2 class="section-title"><span data-i18n="about.title1">Sustainable</span><br><span class="accent" data-i18n="about.title2">Change</span></h2>
+      </div>
+    </div>
+
+    <div class="about-text reveal">
+      <p data-i18n="about.p1">Создаю системы, которые продолжают развиваться без внешнего сопровождения. Работаю с бюджетом любого масштаба и без него. Управляю гибридными командами.</p>
+      <p data-i18n="about.p2">Фокус на трансформацию внутренней культуры, рост LTV и масштабирование бренда.</p>
+    </div>
+
+    <div class="skills-wrap reveal">
+      <span class="skill-tag" data-i18n="skill.1">Corporate Culture</span>
+      <span class="skill-tag alt" data-i18n="skill.2">Strategic Community Development</span>
+      <span class="skill-tag" data-i18n="skill.3">International Experience</span>
+      <span class="skill-tag alt" data-i18n="skill.4">Strategic Partnerships</span>
+      <span class="skill-tag" data-i18n="skill.5">Stakeholder Management</span>
+      <span class="skill-tag alt" data-i18n="skill.6">Digital Transformation & Automation</span>
+      <span class="skill-tag" data-i18n="skill.7">Education Program Design & Management</span>
+      <span class="skill-tag alt" data-i18n="skill.8">Organizational Development</span>
+      <span class="skill-tag" data-i18n="skill.9">Sustainable Change</span>
+      <span class="skill-tag alt" data-i18n="skill.10">Community Leadership</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="experience">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-num" data-i18n="exp.num">03 / Experience</div>
+        <h2 class="section-title"><span data-i18n="exp.title1">Опыт</span><br><span class="accent" data-i18n="exp.title2">работы</span></h2>
+      </div>
+    </div>
+
+    <div class="exp-grid">
+
+      <article class="exp-item reveal" onclick="toggleExp(this)">
+        <div class="exp-head">
+          <div class="exp-date" data-i18n="jiva.date">Дек 2025 — настоящее время</div>
+          <div class="exp-main">
+            <div class="exp-title" data-i18n="jiva.role">Community Lead</div>
+            <div class="exp-company">Jiva Studio</div>
+            <div class="exp-location" data-i18n="jiva.loc">Россия</div>
+          </div>
+          <div class="exp-toggle">+</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-body-inner">
+            <p class="exp-desc" data-i18n="jiva.desc">Управление комьюнити, трансформация внутренней культуры, рост LTV клиентов.</p>
+            <ul class="exp-bullets" data-i18n-list="jiva.bullets"></ul>
+            <div class="core-competencies" data-i18n-core="jiva.core"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-item reveal" onclick="toggleExp(this)">
+        <div class="exp-head">
+          <div class="exp-date" data-i18n="phuket.date">Июнь 2025 — Ноябрь 2025</div>
+          <div class="exp-main">
+            <div class="exp-title" data-i18n="phuket.role">Executive Advisor</div>
+            <div class="exp-company">Phuket Real Estate Development</div>
+            <div class="exp-location">Thailand</div>
+          </div>
+          <div class="exp-toggle">+</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-body-inner">
+            <p class="exp-desc" data-i18n="phuket.desc">Стратегический консалтинг для девелоперского проекта и 4 инвестиционных фондов на рынке недвижимости Пхукета. Фокус: масштабирование B2B-сообщества и построение образовательной инфраструктуры.</p>
+            <ul class="exp-bullets" data-i18n-list="phuket.bullets"></ul>
+            <div class="core-competencies" data-i18n-core="phuket.core"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-item reveal" onclick="toggleExp(this)">
+        <div class="exp-head">
+          <div class="exp-date" data-i18n="global.date">Февраль 2024 — Май 2025</div>
+          <div class="exp-main">
+            <div class="exp-title" data-i18n="global.role">Community Lead & Systems Designer</div>
+            <div class="exp-company">Global Broker League | International Real Estate</div>
+            <div class="exp-location" data-i18n="global.loc">25+ стран</div>
+          </div>
+          <div class="exp-toggle">+</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-body-inner">
+            <p class="exp-desc" data-i18n="global.desc">Построение и масштабирование международной B2B/B2C экосистемы на рынке недвижимости с нуля. Управление гибридной командой (18 FTE + 60 contractors), P&L проекта и маркетинговым бюджетом (20 млн ₽).</p>
+            <ul class="exp-bullets" data-i18n-list="global.bullets"></ul>
+            <div class="core-competencies" data-i18n-core="global.core"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-item reveal" onclick="toggleExp(this)">
+        <div class="exp-head">
+          <div class="exp-date" data-i18n="hh.date">Июнь 2022 — Февраль 2024</div>
+          <div class="exp-main">
+            <div class="exp-title" data-i18n="hh.role">Executive Advisor & Internal Community Consultant</div>
+            <div class="exp-company">HeadHunter | HR-tech</div>
+            <div class="exp-location" data-i18n="hh.loc">Россия</div>
+          </div>
+          <div class="exp-toggle">+</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-body-inner">
+            <p class="exp-desc" data-i18n="hh.desc">Стратегический OD-консалтинг, трансформация HR-функции и построение внутреннего сообщества лидеров в крупнейшей HR-tech компании России.</p>
+            <ul class="exp-bullets" data-i18n-list="hh.bullets"></ul>
+            <div class="core-competencies" data-i18n-core="hh.core"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-item reveal" onclick="toggleExp(this)">
+        <div class="exp-head">
+          <div class="exp-date" data-i18n="atom.date">Март 2023 — Сентябрь 2023</div>
+          <div class="exp-main">
+            <div class="exp-title" data-i18n="atom.role">Community Creator</div>
+            <div class="exp-company">Atom | digital automotive</div>
+            <div class="exp-location" data-i18n="atom.loc">Москва</div>
+          </div>
+          <div class="exp-toggle">+</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-body-inner">
+            <p class="exp-desc" data-i18n="atom.desc">Построение creator ecosystem с нуля для цифрового маркетплейса российского городского электромобиля (EV). Привлечение и онбординг внешних креаторов, формирование ядра сообщества и партнерств.</p>
+            <ul class="exp-bullets" data-i18n-list="atom.bullets"></ul>
+            <div class="core-competencies" data-i18n-core="atom.core"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-item reveal" onclick="toggleExp(this)">
+        <div class="exp-head">
+          <div class="exp-date" data-i18n="sber.date">Сентябрь 2021 — Сентябрь 2022</div>
+          <div class="exp-main">
+            <div class="exp-title" data-i18n="sber.role">Community Architect</div>
+            <div class="exp-company">Sber | banking services</div>
+            <div class="exp-location" data-i18n="sber.loc">Россия</div>
+          </div>
+          <div class="exp-toggle">+</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-body-inner">
+            <p class="exp-desc" data-i18n="sber.desc">Решение проблемы фрагментации экспертизы: создание крупнейшего профессионального сообщества UX- и CX-исследователей в России внутри экосистемы Сбера.</p>
+            <ul class="exp-bullets" data-i18n-list="sber.bullets"></ul>
+            <div class="core-competencies" data-i18n-core="sber.core"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-item reveal" onclick="toggleExp(this)">
+        <div class="exp-head">
+          <div class="exp-date" data-i18n="school.date">Март 2021 — Сентябрь 2021</div>
+          <div class="exp-main">
+            <div class="exp-title" data-i18n="school.role">Community Operations Lead</div>
+            <div class="exp-company">School 21 | digital technologies.</div>
+            <div class="exp-location" data-i18n="school.loc">Москва · Казань · Новосибирск</div>
+          </div>
+          <div class="exp-toggle">+</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-body-inner">
+            <p class="exp-desc" data-i18n="school.desc">Руководство распределенной community-функцией в крупнейшей школе программирования России.</p>
+            <ul class="exp-bullets" data-i18n-list="school.bullets"></ul>
+            <div class="core-competencies" data-i18n-core="school.core"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-item reveal" onclick="toggleExp(this)">
+        <div class="exp-head">
+          <div class="exp-date" data-i18n="ikra.date">Сентябрь 2018 — Март 2021</div>
+          <div class="exp-main">
+            <div class="exp-title" data-i18n="ikra.role">Community Director</div>
+            <div class="exp-company">IKRA | school of innovation</div>
+            <div class="exp-location" data-i18n="ikra.loc">Россия</div>
+          </div>
+          <div class="exp-toggle">+</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-body-inner">
+            <p class="exp-desc" data-i18n="ikra.desc">Управление комьюнити в крупнейшей в России образовательной экосистемой в области креативных методологий и инноваций. Соавтор community-модуля сертифицированной методологии CRAFT.</p>
+            <ul class="exp-bullets" data-i18n-list="ikra.bullets"></ul>
+            <div class="core-competencies" data-i18n-core="ikra.core"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-item reveal" onclick="toggleExp(this)">
+        <div class="exp-head">
+          <div class="exp-date" data-i18n="city.date">Август 2016 — Ноябрь 2018</div>
+          <div class="exp-main">
+            <div class="exp-title" data-i18n="city.role">Digital & Community Lead</div>
+            <div class="exp-company">Сити-XXI век | Real Estate</div>
+            <div class="exp-location" data-i18n="city.loc">Москва</div>
+          </div>
+          <div class="exp-toggle">+</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-body-inner">
+            <p class="exp-desc" data-i18n="city.desc">Управление цифровыми коммуникациями и локальными жилыми сообществами в девелоперских проектах. Охват: 8 соседских клубов, 160+ сотрудников, 200,000+ digital-аудитория, 10,000–20,000 жителей на каждый клуб.</p>
+            <ul class="exp-bullets" data-i18n-list="city.bullets"></ul>
+            <div class="core-competencies" data-i18n-core="city.core"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-item reveal" onclick="toggleExp(this)">
+        <div class="exp-head">
+          <div class="exp-date" data-i18n="citi.date">Май 2014 — Август 2016</div>
+          <div class="exp-main">
+            <div class="exp-title" data-i18n="citi.role">Digital & Regional Growth Lead</div>
+            <div class="exp-company">Ситилинк | FMCG</div>
+            <div class="exp-location" data-i18n="citi.loc">Россия</div>
+          </div>
+          <div class="exp-toggle">+</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-body-inner">
+            <p class="exp-desc" data-i18n="citi.desc">Создание и развитие единой региональной social media экосистемы FMCG-бренда с нуля. Рост без маркетингового бюджета через органические и community-механики.</p>
+            <ul class="exp-bullets" data-i18n-list="citi.bullets"></ul>
+            <div class="core-competencies" data-i18n-core="citi.core"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-item reveal" onclick="toggleExp(this)">
+        <div class="exp-head">
+          <div class="exp-date" data-i18n="communica.date">Апрель 2012 — Апрель 2014</div>
+          <div class="exp-main">
+            <div class="exp-title" data-i18n="communica.role">Account Group Head & Creative Lead</div>
+            <div class="exp-company">Communica | digital agency</div>
+            <div class="exp-location" data-i18n="communica.loc">Москва</div>
+          </div>
+          <div class="exp-toggle">+</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-body-inner">
+            <p class="exp-desc" data-i18n="communica.desc">Руководство группой аккаунтов в креативном агентстве. Управление командой из 10 человек, параллельное ведение до 12 клиентов. Реализация 40+ клиентских проектов полного цикла.</p>
+            <ul class="exp-bullets" data-i18n-list="communica.bullets"></ul>
+            <div class="core-competencies" data-i18n-core="communica.core"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="exp-item reveal" onclick="toggleExp(this)">
+        <div class="exp-head">
+          <div class="exp-date" data-i18n="grand.date">Июль 2009 — Сентябрь 2012</div>
+          <div class="exp-main">
+            <div class="exp-title" data-i18n="grand.role">Chief Editor & Content Community Lead</div>
+            <div class="exp-company">Grand Tour Voyage | tourism & media</div>
+            <div class="exp-location" data-i18n="grand.loc">Москва</div>
+          </div>
+          <div class="exp-toggle">+</div>
+        </div>
+        <div class="exp-body">
+          <div class="exp-body-inner">
+            <p class="exp-desc" data-i18n="grand.desc">Руководство выпуском корпоративного медиа-журнала (offline + online) туристической компании. Управление редакционной командой из 20 человек. Работа с ранним digital-рынком и первыми блогерами.</p>
+            <ul class="exp-bullets" data-i18n-list="grand.bullets"></ul>
+            <div class="core-competencies" data-i18n-core="grand.core"></div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="media">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-num" data-i18n="media.num">04 / Media</div>
+        <h2 class="section-title"><span data-i18n="media.title1">Публикации</span><br><span data-i18n="media.title2">и </span><span class="accent" data-i18n="media.title3">выступления</span></h2>
+      </div>
+    </div>
+
+    <div class="media-grid reveal">
+      <div class="media-card">
+        <div class="media-icon"></div>
+        <div class="media-title" data-i18n="media.craft.title">CRAFT Methodology</div>
+        <div class="media-desc" data-i18n="media.craft.desc">Соавтор community-модуля сертифицированной методологии CRAFT</div>
+        <a href="https://craft.expert/" class="media-link" target="_blank">craft.expert →</a>
+      </div>
+
+      <div class="media-card">
+        <div class="media-icon"></div>
+        <div class="media-title" data-i18n="media.sber.title">SberUniversity Journal</div>
+        <div class="media-desc" data-i18n="media.sber.desc">Образовательные сообщества: кому и зачем нужны комьюнити? (апрель 2022)</div>
+        <a href="https://sberuniversity.ru/edutech-club/journal/22226/" class="media-link" target="_blank">Читать журнал →</a>
+      </div>
+
+      <div class="media-card">
+        <div class="media-icon"></div>
+        <div class="media-title" data-i18n="media.vc.title">VC.ru — hh.ru Case</div>
+        <div class="media-desc" data-i18n="media.vc.desc">Как построить сообщество из сотрудников в корпорации? Кейс hh.ru с инструкцией для HR, T&D, L&D</div>
+        <a href="https://vc.ru/hr/790379-kak-postroit-soobshestvo-iz-sotrudnikov-v-korporacii-ne-tolko-na-slovah-keis-hhru-s-instrukciei-dlya-hr-td-ld" class="media-link" target="_blank">Читать →</a>
+      </div>
+
+      <div class="media-card">
+        <div class="media-icon"></div>
+        <div class="media-title" data-i18n="media.youtube.title">YouTube — Power of Community</div>
+        <div class="media-desc" data-i18n="media.youtube.desc">Вебинар: Social & Business Impact of Communities (IKRA)</div>
+        <a href="https://www.youtube.com/watch?v=5kVWJfMjcv4" class="media-link" target="_blank">Смотреть →</a>
+      </div>
+
+      <div class="media-card">
+        <div class="media-icon"></div>
+        <div class="media-title" data-i18n="media.masha.title">IKRA Blog — Cannes Lions</div>
+        <div class="media-desc" data-i18n="media.masha.desc">Как комьюнити помогло получить Каннских Львов</div>
+        <a href="https://blog.ikraikra.ru/masha-bardak/" class="media-link" target="_blank">Читать →</a>
+      </div>
+
+      <div class="media-card">
+        <div class="media-icon"></div>
+        <div class="media-title" data-i18n="media.irakli.title">IKRA Blog — Irakli Story</div>
+        <div class="media-desc" data-i18n="media.irakli.desc">История выпускника о силе студенческого комьюнити IKRA</div>
+        <a href="https://blog.ikraikra.ru/irakli-story/" class="media-link" target="_blank">Читать →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="education">
+  <div class="container">
+    <div class="section-head reveal">
+      <div>
+        <div class="section-num" data-i18n="edu.num">05 / Education</div>
+        <h2 class="section-title"><span data-i18n="edu.title1">Образование</span><br><span data-i18n="edu.title2">и </span><span class="accent" data-i18n="edu.title3">развитие</span></h2>
+      </div>
+    </div>
+
+    <div class="edu-higher reveal">
+      <h3 class="edu-subtitle" data-i18n="edu.higher">Высшее образование</h3>
+      <div class="edu-higher-list">
+        <div class="edu-higher-item">
+          <span class="edu-year-big">2015</span>
+          <span class="edu-sep">·</span>
+          <span class="edu-title-big" data-i18n="edu.2015">Книгопечатание, Книговед</span>
+        </div>
+        <div class="edu-higher-item">
+          <span class="edu-year-big">2025</span>
+          <span class="edu-sep">·</span>
+          <span class="edu-title-big" data-i18n="edu.2025">Философия, Буддизм</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="qual-section reveal">
+      <h3 class="edu-subtitle" data-i18n="edu.qual">Повышение квалификации</h3>
+      <div class="qual-timeline">
+        <div class="qual-card">
+          <div class="qual-year">2015</div>
+          <div class="qual-title">Business Trainer for Trainers</div>
+        </div>
+        <div class="qual-card">
+          <div class="qual-year">2019</div>
+          <div class="qual-title">Jobs to Be Done</div>
+        </div>
+        <div class="qual-card">
+          <div class="qual-year">2019</div>
+          <div class="qual-title">Lateral Thinking</div>
+        </div>
+        <div class="qual-card">
+          <div class="qual-year">2020</div>
+          <div class="qual-title">Spiral Dynamics · Coach</div>
+        </div>
+        <div class="qual-card">
+          <div class="qual-year">2020</div>
+          <div class="qual-title">TRIZ · Contradiction Analysis</div>
+        </div>
+        <div class="qual-card">
+          <div class="qual-year">2021</div>
+          <div class="qual-title">Theory of Constraints · Coach</div>
+        </div>
+        <div class="qual-card">
+          <div class="qual-year">2022</div>
+          <div class="qual-title">CRAFT Creative Methodology</div>
+        </div>
+        <div class="qual-card">
+          <div class="qual-year">2024</div>
+          <div class="qual-title">Executive Coach — C-level</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+    <h2 class="reveal"><span data-i18n="contact.title1">Let's build</span><br><span data-i18n="contact.title2">something </span><span class="accent" data-i18n="contact.title3">bold</span>.</h2>
+    <div class="contact-links reveal">
+      <a href="mailto:kris.workhard@gmail.com" class="contact-link">✉ kris.workhard@gmail.com</a>
+      <a href="tel:+79990238238" class="contact-link green">☏ +7 (999) 023-82-38</a>
+      <a href="https://t.me/octaviachi" class="contact-link">✈ Telegram · @octaviachi</a>
+      <a href="https://www.linkedin.com/in/kristoshristos" class="contact-link blue">in LinkedIn</a>
+    </div>
+    <div class="reveal" style="margin-bottom:40px">
+      <div class="mobility">
+        <span class="mobility-icon"></span>
+        <span data-i18n="mobility.part1">Международная мобильность</span>
+        <span class="mobility-divider">|</span>
+        <span class="hl" data-i18n="mobility.part2">Открыта к релокации и executive-ролям</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    © 2026 <span data-i18n="footer">Кристина Гегелия · Community Lead & Systems Designer</span>
+  </div>
+</footer>
+
+<script>
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        e.target.classList.add('visible');
+        io.unobserve(e.target);
+      }
+    });
+  },{threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  document.querySelectorAll('.bento-card').forEach(card=>{
+    card.addEventListener('mousemove',(e)=>{
+      const r = card.getBoundingClientRect();
+      card.style.setProperty('--mx', ((e.clientX-r.left)/r.width*100)+'%');
+      card.style.setProperty('--my', ((e.clientY-r.top)/r.height*100)+'%');
+    });
+  });
+
+  function toggleExp(item){
+    const wasExpanded = item.classList.contains('expanded');
+    document.querySelectorAll('.exp-item.expanded').forEach(el=>el.classList.remove('expanded'));
+    if(!wasExpanded){
+      item.classList.add('expanded');
+      setTimeout(()=>{
+        item.scrollIntoView({behavior:'smooth', block:'start'});
+      }, 100);
+    }
+  }
+
+  document.querySelectorAll('.exp-item a').forEach(a=>{
+    a.addEventListener('click', e=>e.stopPropagation());
+  });
+
+  const translations = {
+    ru: {
+      'logo': 'ВАШ ЛУЧШИЙ ВЫБОР',
+      'nav.about': 'О себе',
+      'nav.impact': 'Результаты',
+      'nav.experience': 'Опыт',
+      'nav.media': 'Публикации',
+      'nav.education': 'Образование',
+      'nav.contact': 'Связаться',
+      'hero.firstName': 'Кристина',
+      'hero.lastName': 'Гегелия',
+      'hero.role': 'Community Lead & Systems Designer',
+      'hero.sub': 'Строю и масштабирую сообщества, образовательные программы и корпоративные сети: от локальных команд до международных платформ.',
+      'hero.sub.hl': '17 лет опыта',
+      'hero.sub2': 'в Community Leadership и Ecosystem Design.',
+      'meta.location': 'Локация',
+      'meta.location.value': 'Москва, Россия',
+      'meta.format': 'Формат',
+      'meta.format.value': 'Удалённо · Гибрид',
+      'meta.employment': 'Тип занятости',
+      'meta.employment.value': 'Полная | Проектная',
+      'meta.languages': 'Языки',
+      'meta.languages.value': 'Русский · English C1',
+      'impact.num': '01 / Impact & Scale',
+      'impact.title1': 'Цифры,',
+      'impact.title2': 'которые ',
+      'impact.title3': 'говорят',
+      'impact.b1': 'лет в Community Leadership и Ecosystem Design',
+      'impact.b2': 'community-менеджеров в лидировании',
+      'impact.b3': 'стран присутствия B2B/B2C экосистемы',
+      'impact.b4': 'сотрудников в управлении',
+      'impact.b5': 'корпоративных клиентов в портфеле',
+      'impact.b6': 'часов C-level коучинга',
+      'impact.b7': 'студентов в EdTech',
+      'impact.b8': 'выпускников авторских программ',
+      'impact.b9': 'участников — в образовательных системах',
+      'about.num': '02 / About',
+      'about.title1': 'Sustainable',
+      'about.title2': 'Change',
+      'about.p1': 'Создаю системы, которые продолжают развиваться без внешнего сопровождения. Работаю с бюджетом любого масштаба и без него. Управляю гибридными командами.',
+      'about.p2': 'Фокус на трансформацию внутренней культуры, рост LTV и масштабирование бренда.',
+      'skill.1': 'Corporate Culture',
+      'skill.2': 'Strategic Community Development',
+      'skill.3': 'International Experience',
+      'skill.4': 'Strategic Partnerships',
+      'skill.5': 'Stakeholder Management',
+      'skill.6': 'Digital Transformation & Automation',
+      'skill.7': 'Education Program Design & Management',
+      'skill.8': 'Organizational Development',
+      'skill.9': 'Sustainable Change',
+      'skill.10': 'Community Leadership',
+      'exp.num': '03 / Experience',
+      'exp.title1': 'Опыт',
+      'exp.title2': 'работы',
+      'media.num': '04 / Media',
+      'media.title1': 'Публикации',
+      'media.title2': 'и ',
+      'media.title3': 'выступления',
+      'media.craft.title': 'CRAFT Methodology',
+      'media.craft.desc': 'Соавтор community-модуля сертифицированной методологии CRAFT',
+      'media.sber.title': 'SberUniversity Journal',
+      'media.sber.desc': 'Образовательные сообщества: кому и зачем нужны комьюнити? (апрель 2022)',
+      'media.vc.title': 'VC.ru — hh.ru Case',
+      'media.vc.desc': 'Как построить сообщество из сотрудников в корпорации? Кейс hh.ru с инструкцией для HR, T&D, L&D',
+      'media.youtube.title': 'YouTube — Power of Community',
+      'media.youtube.desc': 'Вебинар: Social & Business Impact of Communities (IKRA)',
+      'media.masha.title': 'IKRA Blog — Cannes Lions',
+      'media.masha.desc': 'Как комьюнити помогло получить Каннских Львов',
+      'media.irakli.title': 'IKRA Blog — Irakli Story',
+      'media.irakli.desc': 'История выпускника о силе студенческого комьюнити IKRA',
+      'edu.num': '05 / Education',
+      'edu.title1': 'Образование',
+      'edu.title2': 'и ',
+      'edu.title3': 'развитие',
+      'edu.higher': 'Высшее образование',
+      'edu.qual': 'Повышение квалификации',
+      'edu.2025': 'Философия, Буддизм',
+      'edu.2015': 'Книгопечатание, Книговед',
+      'mobility.part1': 'Международная мобильность',
+      'mobility.part2': 'Открыта к релокации и executive-ролям',
+      'contact.title1': "Давайте создадим",
+      'contact.title2': 'что-то ',
+      'contact.title3': 'смелое',
+      'footer': 'Кристина Гегелия · Community Lead & Systems Designer',
+
+      'jiva.date': 'Дек 2025 — настоящее время',
+      'jiva.role': 'Community Lead',
+      'jiva.loc': 'Россия',
+      'jiva.desc': 'Управление комьюнити, трансформация внутренней культуры, рост LTV клиентов.',
+      'jiva.bullets': [
+        'Трансформировала модель работы штатной команды из конкурентной в коллаборативную, увеличив среднюю загрузку преподавателей на 75–110% (с 12–14 до 25–27 чел.) и масштабировав выручку от новых программ на 20%+.',
+        'Спроектировала и запустила 5 кросс-функциональных образовательных продуктов на стыке экспертиз, обеспечив рост Retention Rate и возвратности клиентской базы на 21%.',
+        'Организовала и провела под ключ 2 международных образовательных ретрита (Индия): управляла бюджетом 1.5–2 млн руб. на каждый проект, выстроив логистику, работу с локальными партнерами и адаптацию программы, достигнув NPS на уровне 90+.',
+        'Масштабировала каналы привлечения (Brand Awareness) с нулевым маркетинговым бюджетом: запустила поток из 4 открытых мероприятий в месяц и интегрировала студию в 3 отраслевых фестиваля (бюджет 100 тыс. руб.), обеспечив устойчивый приток новой аудитории.',
+        'Выступила стратегическим партнером фаундера в период орг. трансформации: внедрила Agile-подходы и Team Coaching, запустила систему регулярных стратегических синков и супервизий, снизили турбулентность и синхронизировала команду вокруг единых KPI.'
+      ],
+      'jiva.core': {
+        'Strategy & Product': 'Ecosystem Building, B2B/B2C Product Strategy, Go-to-Market (GTM), Unit Economics (P&L, ROMI, Margin), JTBD, Design Thinking.',
+        'Community & Growth': 'Community-Led Growth (CLG), Organizational Design, Customer Journey (CJM), Retention & LTV Strategy.',
+        'Management & Ops': 'Cross-functional Team Leadership (18 FTE), Stakeholder Management (C-level, GR/Gov), Agile, Theory of Constraints (ToC), TRIZ.'
+      },
+
+      'phuket.date': 'Июнь 2025 — Ноябрь 2025',
+      'phuket.role': 'Executive Advisor',
+      'phuket.desc': 'Стратегический консалтинг для девелоперского проекта и 4 инвестиционных фондов на рынке недвижимости Пхукета. Фокус: масштабирование B2B-сообщества и построение образовательной инфраструктуры.',
+      'phuket.bullets': [
+        'Спроектировала и внедрила CRM-архитектуру для 2000 пользователей: автоматизировала клиентские и партнерские взаимодействия, обеспечив рост конверсии на 15% за счет оптимизации воронки и сокращения цикла сделки.',
+        'Масштабировала профессиональное B2B-сообщество с 30 до 70 участников (+133%) и увеличила посещаемость отраслевых мероприятий с 50–60 до 100–120 человек (+80–100%) через выстраивание системы нетворкинга и стратегических партнерств.',
+        'Спроектировала образовательную инфраструктуру под ключ: разработала программу и календарь событий на год, запустила закрытый клуб на 200 участников и серию встреч на 150–200 человек, обеспечив устойчивый поток профессионального развития и нетворкинга.'
+      ],
+      'phuket.core': {
+        'Strategy & Advisory': 'Executive Advisory, Strategic Consulting (4 funds + developer), Stakeholder Alignment, Business Model Transformation.',
+        'Community & Growth': 'B2B Community Scaling (+133%), Event Management (200+ attendees), Educational Program Design, Closed Club Management.'
+      },
+
+      'global.date': 'Февраль 2024 — Май 2025',
+      'global.role': 'Community Lead & Systems Designer',
+      'global.loc': '25+ стран',
+      'global.desc': 'Построение и масштабирование международной B2B/B2C экосистемы на рынке недвижимости с нуля. Управление гибридной командой (18 FTE + 60 contractors), P&L проекта и маркетинговым бюджетом (20 млн ₽).',
+      'global.bullets': [
+        'Спроектировала и вывела на рынок международную экосистему с нуля, сформировав гибридную кросс-функциональную команду (18 FTE + 60 contractors: Product, IT, Ed, Ops).',
+        'Архитектировала образовательную и цифровую инфраструктуру: разработала профессиональные стандарты и методологические треки, а также внедрила Digital-экосистему (кастомные сервисы, CRM-логика, автоматизация), сократив время онбординга и усилив LTV участников.',
+        'Выстроила систему международных партнерств и GR-взаимодействий: провела успешные переговоры с государственными структурами и интегрировала проект в международные отраслевые соглашения, усилив бренд на глобальном рынке и обеспечив присутствие в 25+ странах (9 активных рынков, включая BRICS).',
+        'Обеспечила коммерческую устойчивость и операционную окупаемость проекта на этапе активного масштабирования: запустила B2C-продукты (чек 100–400 тыс. ₽) с выручкой 88 млн ₽.',
+        'Монетизировала B2B-направление через запуск закрытого профессионального сообщества: привлекла 60+ ключевых игроков рынка за первые 6 месяцев, обеспечив ACV (годовой взнос) на уровне 1.2 млн ₽ с участника и достигнув Retention Rate 96% через систему Community-Led Growth.'
+      ],
+      'global.core': {
+        'Strategy & Product': 'Ecosystem Building, B2B/B2C Product Strategy, Go-to-Market (GTM), Unit Economics (P&L, ROMI, Margin, ACV), JTBD, Design Thinking.',
+        'Community & Growth': 'Community-Led Growth (CLG), Organizational Design, Customer Journey (CJM), Retention Strategy (до 96%), Hybrid Team Management.',
+        'Management & Ops': 'Cross-functional Leadership (18 FTE + 60 contractors), Stakeholder Management (C-level, GR/Gov), Agile, Theory of Constraints (ToC), TRIZ.'
+      },
+
+      'hh.date': 'Июнь 2022 — Февраль 2024',
+      'hh.role': 'Executive Advisor & Internal Community Consultant',
+      'hh.loc': 'Россия',
+      'hh.desc': 'Стратегический OD-консалтинг, трансформация HR-функции и построение внутреннего сообщества лидеров в крупнейшей HR-tech компании России.',
+      'hh.bullets': [
+        'Спроектировала и реализовала двухлетнюю программу организационного развития для 80+ HR-директоров и руководителей: обеспечила переход от операционного мышления к продуктовому и стратегическому, что позволило HR-функции стать полноценным бизнес-партнером.',
+        'Обеспечила автономность и устойчивость трансформации: после завершения активной фазы консалтинга система продолжила развиваться без внешнего сопровождения, а HR-команды самостоятельно запустили 7 новых внутренних продуктов и повысили eNPS, что подтверждает зрелость внедренных практик.',
+        'Провела 20+ стратегических фасилитаций и Executive Coaching-сессий с C-level и HR-лидерами: синхронизировала операционные задачи с бизнес-стратегией и внедрила культуру горизонтального взаимодействия и peer-to-peer обучения.',
+        'Выступила методологическим архитектором при запуске внутренней социальной сети «Сетка»: спроектировала сценарии взаимодействия, механики обмена знаниями и CJM сотрудников для ключевой команды из 5-8 оунеров продукта, обеспечив успешный старт и масштабирование культуры Knowledge Sharing.',
+        'Масштабировала успешный опыт трансформации на внешний рынок: упаковала кейс в публичную статью (VC.ru) и стала приглашенным экспертом профильного подкаста, усилив HR-бренд hh.ru и закрепив статус лидера мнений в T&D / OD-сообществе.'
+      ],
+      'hh.core': {
+        'Strategy & OD': 'Organizational Development (OD), HR Transformation, Change Management, Executive Coaching, Strategic Facilitation, Sustainable Organizational Change.',
+        'Community & Product': 'Internal Community Building, Product Thinking in HR, Knowledge Sharing Systems, Employee Experience (EX), CJM Design.',
+        'Learning Design': 'Leadership Development (80+ leaders), Peer-to-Peer Learning, Mindset & Skillset Transformation.'
+      },
+
+      'atom.date': 'Март 2023 — Сентябрь 2023',
+      'atom.role': 'Community Creator',
+      'atom.loc': 'Москва',
+      'atom.desc': 'Построение creator ecosystem с нуля для цифрового маркетплейса российского городского электромобиля (EV). Привлечение и онбординг внешних креаторов, формирование ядра сообщества и партнерств.',
+      'atom.bullets': [
+        'Спроектировала и запустила creator ecosystem для in-car digital marketplace: разработала стратегию привлечения креаторов, спроектировала воронку онбординга и обеспечила формирование ядра сообщества из 50 активных участников на этапе pre-launch.',
+        'Построила многоуровневую воронку привлечения внешних контрибьюторов: привлекла 20,000+ потенциальных креаторов, конвертировав 3,000 в зарегистрированных участников, 150 в активных и 50 в постоянных членов сообщества для долгосрочного сотрудничества.',
+        'Выстроила систему стратегических партнерств: провела переговоры с 60+ государственными организациями, вузами и tech-компаниями, обеспечив приток креаторов через образовательные программы и конкурсы.',
+        'Запустила систему активаций для привлечения креаторов: провела 2 хакатона, обеспечив генерацию 12 прототипов приложений для in-car entertainment и пользовательских сервисов.',
+        'Определила контентную стратегию маркетплейса: спроектировала 7+ направлений (навигация, медиа, музыка, подкасты, развлечения, пользовательские приложения) и запустила механики монетизации для креаторов.',
+        'Обеспечила устойчивость и автономность экосистемы: передала в операционное управление внутренней команде все процессы, воронки и партнерства, обеспечив бесшовный переход и продолжение роста без внешнего сопровождения.'
+      ],
+      'atom.core': {
+        'Creator Economy & Marketplace': 'Creator Relations, Creator Onboarding, Marketplace Strategy, Digital Platform Development, In-Car Entertainment, EV Ecosystem.',
+        'Ecosystem & Growth': 'Ecosystem Building, Funnel Optimization (20k → 50 core), Partner Management (60+ partners), Hackathons (12 prototypes), Innovation Programs.',
+        'Strategy & Ops': 'GR & Edu Partnerships, Content Strategy (7+ verticals), Community Lifecycle Management, Sustainable Ecosystem Design.'
+      },
+
+      'sber.date': 'Сентябрь 2021 — Сентябрь 2022',
+      'sber.role': 'Community Architect',
+      'sber.loc': 'Россия',
+      'sber.desc': 'Решение проблемы фрагментации экспертизы: создание крупнейшего профессионального сообщества UX- и CX-исследователей в России внутри экосистемы Сбера.',
+      'sber.bullets': [
+        'Создала с нуля крупнейшее профессиональное сообщество UX- и CX-исследователей в России: провела картирование исследовательского контура Сбера, выявила и объединила 500+ исследователей из различных бизнес-единиц и трайбов, масштабировав сообщество до 1500+ участников за первый год.',
+        'Спроектировала и внедрила систему knowledge sharing между командами: создала инфраструктуру обмена исследовательскими практиками, сократила дублирование исследований и ускорила доступ к существующим решениям на 26%, сократив время на поиск экспертизы на 134 часа.',
+        'Разработала совместно с HR единую профессиональную идентичность исследователей: создала карьерные треки, компетентностные модели, систему грейдов и KPI/OKR для UX- и CX-исследователей, обеспечив прохождение через новые треки 120 специалистов (найм + переаккредитация) и повысив прозрачность карьерного роста.',
+        'Организовала и провела 6 внутренних конференций и 1 крупное внешнее мероприятие для исследовательского сообщества: выстроила систему обмена лучшими практиками, усилила профессиональную идентичность и создала платформу для горизонтального взаимодействия.',
+        'Выстроила масштабную партнерскую сеть: привлекла и интегрировала 120+ внешних партнеров из экосистемы Сбера и 20+ партнеров вне экосистемы (корпорации, профессиональные сообщества, лидеры рынка), усилив экспертный бренд сообщества и создав центр притяжения для рынка исследований.',
+        'Сократила время на разработку исследовательских решений на 28% через внедрение практик knowledge sharing, создание репозитория лучших практик и формирование системы внутренних экспертных связей, повысив эффективность исследовательской функции.'
+      ],
+      'sber.core': {
+        'Research & Community': 'UX Research, CX Research, Research Operations, Professional Community Building (1500+ members), Expert Network, Knowledge Sharing Systems.',
+        'HR & OD': 'Career Path Development (120 specialists), Competency Model Design, Grade System, KPI/OKR Design, Performance Management, Role Definition.',
+        'Strategy & Branding': 'Employer Branding, External Relations (140+ partners), Conference Organization (6 internal + 1 external), Cross-functional Collaboration, Fintech Ecosystem.',
+        'Management': 'Large-scale Community Architecture, Stakeholder Management, Change Management, Research Infrastructure Design.'
+      },
+
+      'school.date': 'Март 2021 — Сентябрь 2021',
+      'school.role': 'Community Operations Lead',
+      'school.loc': 'Москва · Казань · Новосибирск',
+      'school.desc': 'Руководство распределенной community-функцией в крупнейшей школе программирования России.',
+      'school.bullets': [
+        'Руководила распределенной командой из 20 community-менеджеров и 300 волонтеров в 3 кампусах (Москва, Казань, Новосибирск), обеспечивая сопровождение образовательной экосистемы объемом 7500+ участников (абитуриенты и студенты).',
+        'Организовала запуск нового кампуса в Новосибирске с нуля за 4.5 месяца: провела найм и онбординг команды, выстроила операционные процессы и обеспечила набор 1500 абитуриентов на старте.',
+        'Провела полную реструктуризацию 3 community-контуров (студенческий, волонтерский, внутренний профессиональный): перестроила процессы управления, снизила нагрузку на команду и повысила операционную устойчивость.',
+        'Снизила текучесть community-менеджеров до 30% в год через оптимизацию процессов, перераспределение нагрузки и внедрение системы поддержки, обеспечив стабилизацию команды.',
+        'Обеспечила рост образовательной успеваемости студентов с 60% до 64% (сдавших экзамены) за 7 месяцев через оптимизацию процессов сопровождения, автоматизацию контроля успеваемости и внедрение системы раннего выявления проблемных зон.',
+        'Развила партнерскую экосистему из 80+ B2B-партнеров: привлекла экспертов, запустила программы стажировок для студентов, обеспечила дополнительное финансирование и инфраструктурную поддержку, усилив образовательную среду.'
+      ],
+      'school.core': {
+        'Education & Community Ops': 'Education Operations, Student Experience, Community Operations, Volunteer Management, Multi-campus Management, Regional Launch.',
+        'Strategy & OD': 'Organizational Restructuring, Change Management, Process Optimization, Operational Efficiency, Team Stabilization.',
+        'Partnerships & Growth': 'B2B Partnerships (80+), Stakeholder Management, Ecosystem Development, Internship Programs, Expert Network.'
+      },
+
+      'ikra.date': 'Сентябрь 2018 — Март 2021',
+      'ikra.role': 'Community Director',
+      'ikra.loc': 'Россия',
+      'ikra.desc': 'Управление комьюнити в крупнейшей в России образовательной экосистемой в области креативных методологий и инноваций. Соавтор community-модуля сертифицированной методологии CRAFT.',
+      'ikra.bullets': [
+        '<strong style="color:var(--acid-y)">B2B-направление:</strong> управляла портфелем из 200+ корпоративных клиентов (Сбер, Cartier, Тинькофф, Мегафон): обеспечила рост среднего чека на 10–18% в зависимости от сегмента и увеличила повторные продажи через развитие сообщества корпоративных клиентов.',
+        '<strong style="color:var(--acid-g)">B2C-направление:</strong> построила с нуля alumni-community для 20,000+ выпускников спустя 10 лет существования организации: разработала механики удержания выпускников разных поколений, повысила вовлеченность новых участников и интегрировала их в существующую экосистему.',
+        '<strong style="color:var(--acid-y)">Кураторское сообщество и OD:</strong> сформировала с нуля сообщество из 80+ кураторов и преподавателей: снизила конкуренцию между экспертами и перевела культуру взаимодействия к модели сотрудничества и совместного создания продуктов.',
+        '<strong style="color:var(--acid-g)">Международные проекты:</strong> спроектировала и провела международный образовательный интенсив для Mars в Стамбуле: управляла программой для 300+ участников и координацией 100+ спикеров, экспертов и организаторов.',
+        '<strong style="color:var(--acid-y)">Авторские программы и методология:</strong> разработала и провела авторские программы по Community Development, Human-Centered Business, Community Architecture: обучила 6000+ выпускников. Соавтор community-модуля сертифицированной методологии CRAFT (Василий Лебедев).'
+      ],
+      'ikra.core': {
+        'Business Methodologies': 'Agile, JTBD, Design Thinking, Customer Journey Map, Theory of Constraints, Service Design, Product Discovery.',
+        'Creative Methodologies': 'TRIZ, Lateral Thinking, Creative Problem Solving.',
+        'Community Methodologies': 'Community Lifecycle, Community-Led Growth, Peer Learning, Communities of Practice, Knowledge Sharing, Alumni Management.',
+        'Educational Approaches': 'Learning Experience Design, Cohort-Based Learning, Facilitation, Action Learning.',
+        'Authorship': 'Community Development, Human-Centered Business, Community Architecture, Organizational Communities, CRAFT Methodology (co-author).'
+      },
+
+      'city.date': 'Август 2016 — Ноябрь 2018',
+      'city.role': 'Digital & Community Lead',
+      'city.loc': 'Москва',
+      'city.desc': 'Управление цифровыми коммуникациями и локальными жилыми сообществами в девелоперских проектах. Охват: 8 соседских клубов, 160+ сотрудников, 200,000+ digital-аудитория, 10,000–20,000 жителей на каждый клуб.',
+      'city.bullets': [
+        'Управляла экосистемой из 8 соседских клубов в жилых кварталах: координировала работу 160+ сотрудников операционного контура и обеспечивала связку между девелопером, управляющей компанией и 10,000–20,000 жителей каждого клуба.',
+        'Создала с нуля digital-экосистему для жилых проектов («Рафинад», «Краски Жизни», «Хилл-8» и др.): разработала коммуникационные стратегии и построила SMM-структуру с охватом 200,000+ пользователей, сформировав lifestyle-позиционирование жилых пространств.',
+        'Выстроила полный клиентский цикл (Customer Lifecycle) для жилых проектов: управляла коммуникациями на всех этапах (привлечение интереса → поддержка решения о покупке → пост-покупочное вовлечение), обеспечив удержание жителей через community-механики.',
+        'Выстроила систему операционной координации между девелопером, управляющими компаниями и локальными партнерами: обеспечила бесшовное взаимодействие контентных и операционных потоков внутри экосистемы жилых проектов.',
+        'Развила локальные сообщества внутри жилых комплексов: запустила систему соседских активностей и обеспечила удержание жителей через community-механики, повысив вовлеченность и снизив отток.'
+      ],
+      'city.core': {
+        'Community & CX': 'Community Management, Customer Experience (CX), Customer Lifecycle, Retention Strategy, Local Community Building.',
+        'Digital & Communications': 'Digital Communications Strategy, SMM Strategy, Ecosystem Management, Lifestyle Positioning.',
+        'Operations & Stakeholders': 'Operational Coordination, Stakeholder Management, Service Design, Partner Management.',
+        'Real Estate': 'Real Estate Marketing, Residential Communities, Urban Development.'
+      },
+
+      'citi.date': 'Май 2014 — Август 2016',
+      'citi.role': 'Digital & Regional Growth Lead',
+      'citi.loc': 'Россия',
+      'citi.desc': 'Создание и развитие единой региональной social media экосистемы FMCG-бренда с нуля. Рост без маркетингового бюджета через органические и community-механики.',
+      'citi.bullets': [
+        'Построила с нуля единую региональную SMM-экосистему: объединила разрозненные региональные сообщества в единую управляемую систему и обеспечила рост аудитории с 1,000 до 80,000+ подписчиков за 1 год (80x рост).',
+        'Достигла Engagement Rate 0.57 (при среднем рынке 0.32 и входном показателе 0.11): увеличила вовлеченность аудитории в 5 раз через запуск системы онлайн-комьюнити, офлайн-встреч и региональных активаций.',
+        'Обеспечила рост выручки через social media каналы с 1.5 млн до 20 млн ₽ в год (13x рост) без маркетингового бюджета: построила growth-систему на органических и партнерских механиках.',
+        'Создала распределенную сеть локальных амбассадоров и координаторов по модели "hub-and-spoke": выстроила систему управления региональными коммуникациями и обеспечила консолидацию аудитории в единое сообщество.',
+        'Разработала и внедрила контентную стратегию для регионального FMCG-бренда: оптимизировала структуру публикаций, запустила кросс-региональные коммуникации и интегрировала онлайн и офлайн каналы в единую систему удержания.',
+        'Организовала систему региональных офлайн-активаций и смешанных digital + offline кампаний: провела встречи подписчиков, региональные мероприятия и обеспечила бесшовный переход аудитории между каналами.'
+      ],
+      'citi.core': {
+        'Growth & Community': 'Community-Led Growth, Regional Marketing Strategy, Social Media Growth (80x), Engagement Strategy (5x), Organic Growth Strategy.',
+        'Operations & Architecture': 'Hub-and-Spoke Communication Model, Distributed Team Management, Lifecycle Marketing, Customer Engagement Systems.',
+        'Content & Events': 'Content Strategy, Event-driven Marketing, Influencer/Ambassador Model, Online-Offline Integration.',
+        'FMCG': 'Regional FMCG Marketing, Local Community Building, Brand Positioning.'
+      },
+
+      'communica.date': 'Апрель 2012 — Апрель 2014',
+      'communica.role': 'Account Group Head & Creative Lead',
+      'communica.loc': 'Москва',
+      'communica.desc': 'Руководство группой аккаунтов в креативном агентстве. Управление командой из 10 человек, параллельное ведение до 12 клиентов. Реализация 40+ клиентских проектов полного цикла.',
+      'communica.bullets': [
+        'Руководила группой аккаунтов из 10 специалистов и параллельно вела до 12 клиентов одновременно: обеспечила успешную реализацию 40+ проектов полного цикла (стратегия → креатив → продакшн → digital → офлайн) и построила систему эффективного управления портфелем.',
+        'Реализовала интегрированные 360° кампании для крупных брендов (МегаФон, федеральные кампании): координировала работу креативных, SMM, продакшн и ивент-команд, обеспечив бесшовное выполнение проектов в агентском темпе и достигнув фестивального признания.',
+        'Спроектировала и провела масштабную фестивальную кампанию Foursquare Summer Contribution в Москве: разработала immersive / experiential механики, координировала digital + offline активности и обеспечила высокий уровень вовлеченности аудитории и медиа-охват.',
+        'Организовала запуск нового бренда Curling в России: выстроила презентацию в партнерстве с Британским посольством, координировала все этапы от стратегии до реализации и обеспечила успешный market entry.',
+        'Развила систему клиентских отношений и обеспечила рост repeat business через выстраивание долгосрочных партнерств и поставку award-driven кампаний, повысив удовлетворенность клиентов и усилив репутацию агентства.',
+        'Внедрила систему кросс-функциональной координации между креативом, продакшеном, digital и ивент-командами: сократила время на согласование и повысила качество реализации проектов через оптимизацию внутренних процессов.'
+      ],
+      'communica.core': {
+        'Account & Project Leadership': 'Account Management (agency level), Cross-functional Team Leadership (10 people), Multi-client Management (12 concurrent), Portfolio Management (40+ projects).',
+        'Creative & Campaigns': '360° Campaign Management, Creative Strategy, Brand Activation, Integrated Marketing Communications, Award-driven Campaigns.',
+        'Events & Experiential': 'Event Marketing, Experiential Marketing, Immersive Campaigns, Festival Activations, Market Entry.',
+        'Client & Ops': 'Client Relationship Management, Production Management, Pitching & New Business Support, Agency Operations.'
+      },
+
+      'grand.date': 'Июль 2009 — Сентябрь 2012',
+      'grand.role': 'Chief Editor & Content Community Lead',
+      'grand.loc': 'Москва',
+      'grand.desc': 'Руководство выпуском корпоративного медиа-журнала (offline + online) туристической компании. Управление редакционной командой из 20 человек. Работа с ранним digital-рынком и первыми блогерами.',
+      'grand.bullets': [
+        'Руководила редакционной командой из 20 специалистов и обеспечила полный цикл производства корпоративного журнала (offline + online): сформировала контентную стратегию на основе бизнес-достижений компании и создала культуру корпоративного сторителлинга.',
+        'Развила систему партнерской монетизации медиа-канала: привлекла рекламных партнеров и запустила интеграции с внешними брендами, обеспечив устойчивую рекламную модель и диверсифицировав источники дохода.',
+        'Выстроила работу с ранним digital-рынком и первыми блогерами (LiveJournal, digital-инфлюенсеры): интегрировала блогерские сообщества в коммуникационную стратегию компании и сформировала первые digital-каналы присутствия бренда.',
+        'Создала систему корпоративного сторителлинга на основе реальных кейсов сотрудников и топ-менеджеров: разработала механики «историй успеха» и использовала медиа как инструмент внутреннего и внешнего брендинга, усилив корпоративную культуру.',
+        'Оптимизировала редакционный процесс и внедрила систему кросс-функциональной координации между авторами, редакторами и колл-центром: сократила время на производство материалов и повысила качество контента.'
+      ],
+      'grand.core': {
+        'Media & Content': 'Editorial Management, Content Strategy, Media Production, Brand Journalism, Corporate Storytelling.',
+        'Early Digital & Community': 'Early Social Media Marketing (LiveJournal), Community-driven Storytelling, Blogger Relations, Digital Influencer Engagement.',
+        'Business & Partnerships': 'Partnership Development, Advertising Sales (media), Monetization Strategy, Cross-functional Team Leadership (20 people).'
+      }
+    },
+
+    en: {
+      'logo': 'YOUR BEST CHOICE',
+      'nav.about': 'About',
+      'nav.impact': 'Impact',
+      'nav.experience': 'Experience',
+      'nav.media': 'Media',
+      'nav.education': 'Education',
+      'nav.contact': 'Contact',
+      'hero.firstName': 'Kristina',
+      'hero.lastName': 'Gegelia',
+      'hero.role': 'Community Lead & Systems Designer',
+      'hero.sub': 'I build and scale communities, educational programs and corporate networks: from local teams to international platforms.',
+      'hero.sub.hl': '17 years of experience',
+      'hero.sub2': 'in Community Leadership and Ecosystem Design.',
+      'meta.location': 'Location',
+      'meta.location.value': 'Moscow, Russia',
+      'meta.format': 'Format',
+      'meta.format.value': 'Remote · Hybrid',
+      'meta.employment': 'Employment',
+      'meta.employment.value': 'Full-time | Contract',
+      'meta.languages': 'Languages',
+      'meta.languages.value': 'Russian · English C1',
+      'impact.num': '01 / Impact & Scale',
+      'impact.title1': 'Numbers',
+      'impact.title2': 'that ',
+      'impact.title3': 'speak',
+      'impact.b1': 'years in Community Leadership and Ecosystem Design',
+      'impact.b2': 'community managers led',
+      'impact.b3': 'countries covered by B2B/B2C ecosystem',
+      'impact.b4': 'staff in management',
+      'impact.b5': 'corporate clients in portfolio',
+      'impact.b6': 'hours of C-level coaching',
+      'impact.b7': 'students in EdTech',
+      'impact.b8': 'graduates of author\'s programs',
+      'impact.b9': 'participants across educational systems',
+      'about.num': '02 / About',
+      'about.title1': 'Sustainable',
+      'about.title2': 'Change',
+      'about.p1': 'I build systems that keep evolving without external support. I work with budgets of any scale — and with none at all. I lead hybrid teams.',
+      'about.p2': 'Focus — internal culture transformation, LTV growth and brand scaling.',
+      'skill.1': 'Corporate Culture',
+      'skill.2': 'Strategic Community Development',
+      'skill.3': 'International Experience',
+      'skill.4': 'Strategic Partnerships',
+      'skill.5': 'Stakeholder Management',
+      'skill.6': 'Digital Transformation & Automation',
+      'skill.7': 'Education Program Design & Management',
+      'skill.8': 'Organizational Development',
+      'skill.9': 'Sustainable Change',
+      'skill.10': 'Community Leadership',
+      'exp.num': '03 / Experience',
+      'exp.title1': 'Work',
+      'exp.title2': 'Experience',
+      'media.num': '04 / Media',
+      'media.title1': 'Publications',
+      'media.title2': '& ',
+      'media.title3': 'speaking',
+      'media.craft.title': 'CRAFT Methodology',
+      'media.craft.desc': 'Co-author of community module in certified CRAFT methodology',
+      'media.sber.title': 'SberUniversity Journal',
+      'media.sber.desc': 'Educational communities: who needs them and why? (April 2022)',
+      'media.vc.title': 'VC.ru — hh.ru Case',
+      'media.vc.desc': 'How to build an employee community in a corporation? hh.ru case with instructions for HR, T&D, L&D',
+      'media.youtube.title': 'YouTube — Power of Community',
+      'media.youtube.desc': 'Webinar: Social & Business Impact of Communities (IKRA)',
+      'media.masha.title': 'IKRA Blog — Cannes Lions',
+      'media.masha.desc': 'How community helped win Cannes Lions',
+      'media.irakli.title': 'IKRA Blog — Irakli Story',
+      'media.irakli.desc': 'Graduate story about the power of IKRA student community',
+      'edu.num': '05 / Education',
+      'edu.title1': 'Education',
+      'edu.title2': '& ',
+      'edu.title3': 'growth',
+      'edu.higher': 'Higher Education',
+      'edu.qual': 'Professional Development',
+      'edu.2025': 'Philosophy, Buddhism',
+      'edu.2015': 'Book Printing, Book Studies',
+      'mobility.part1': 'International mobility',
+      'mobility.part2': 'Open to relocation and executive roles',
+      'contact.title1': "Let's build",
+      'contact.title2': 'something ',
+      'contact.title3': 'bold',
+      'footer': 'Kristina Gegelia · Community Lead & Systems Designer',
+
+      'jiva.date': 'Dec 2025 — present',
+      'jiva.role': 'Community Lead',
+      'jiva.loc': 'Russia',
+      'jiva.desc': 'Community management, internal culture transformation, client LTV growth.',
+      'jiva.bullets': [
+        'Transformed the in-house team model from competitive to collaborative, increasing average teacher load by 75–110% (from 12–14 to 25–27 people) and scaling revenue from new programs by 20%+.',
+        'Designed and launched 5 cross-functional educational products at the intersection of expertise areas, driving a 21% increase in Retention Rate and client base return.',
+        'Organized and delivered 2 international educational retreats in India end-to-end: managed a budget of ₽1.5–2M per project, built logistics, local partner relations and program adaptation, achieving NPS 90+.',
+        'Scaled acquisition channels (Brand Awareness) with zero marketing budget: launched a flow of 4 open events per month and integrated the studio into 3 industry festivals (₽100K budget), ensuring a steady inflow of new audiences.',
+        'Acted as a strategic partner to the founder during organizational transformation: introduced Agile and Team Coaching, launched regular strategic syncs and supervision, reduced turbulence and aligned the team around unified KPIs.'
+      ],
+      'jiva.core': {
+        'Strategy & Product': 'Ecosystem Building, B2B/B2C Product Strategy, Go-to-Market (GTM), Unit Economics (P&L, ROMI, Margin), JTBD, Design Thinking.',
+        'Community & Growth': 'Community-Led Growth (CLG), Organizational Design, Customer Journey (CJM), Retention & LTV Strategy.',
+        'Management & Ops': 'Cross-functional Team Leadership (18 FTE), Stakeholder Management (C-level, GR/Gov), Agile, Theory of Constraints (ToC), TRIZ.'
+      },
+
+      'phuket.date': 'June 2025 — Nov 2025',
+      'phuket.role': 'Executive Advisor',
+      'phuket.desc': 'Strategic consulting for a developer project and 4 investment funds in the Phuket real estate market. Focus: B2B community scaling and educational infrastructure.',
+      'phuket.bullets': [
+        'Designed and deployed CRM architecture for 2,000 users: automated client and partner interactions, driving a 15% conversion lift through funnel optimization and shortened deal cycles.',
+        'Scaled a professional B2B community from 30 to 70 members (+133%) and increased industry event attendance from 50–60 to 100–120 people (+80–100%) through networking systems and strategic partnerships.',
+        'Designed educational infrastructure end-to-end: built an annual program and event calendar, launched a closed club of 200 members and a series of 150–200 attendee meetups, ensuring a sustainable flow of professional development and networking.'
+      ],
+      'phuket.core': {
+        'Strategy & Advisory': 'Executive Advisory, Strategic Consulting (4 funds + developer), Stakeholder Alignment, Business Model Transformation.',
+        'Community & Growth': 'B2B Community Scaling (+133%), Event Management (200+ attendees), Educational Program Design, Closed Club Management.'
+      },
+
+      'global.date': 'Feb 2024 — May 2025',
+      'global.role': 'Community Lead & Systems Designer',
+      'global.loc': '25+ countries',
+      'global.desc': 'Built and scaled an international B2B/B2C real estate ecosystem from scratch. Managed a hybrid team (18 FTE + 60 contractors), project P&L and a ₽20M marketing budget.',
+      'global.bullets': [
+        'Designed and brought an international ecosystem to market from scratch, forming a hybrid cross-functional team (18 FTE + 60 contractors: Product, IT, Ed, Ops).',
+        'Architected educational and digital infrastructure: developed professional standards and methodological tracks, and deployed a Digital ecosystem (custom services, CRM logic, automation), reducing onboarding time and increasing member LTV.',
+        'Built a system of international partnerships and GR relations: led successful negotiations with government bodies and integrated the project into international industry agreements, strengthening the brand on the global market and establishing presence in 25+ countries (9 active markets, including BRICS).',
+        'Delivered commercial sustainability and operational payback during active scaling: launched B2C products (ticket size ₽100–400K) generating ₽88M revenue.',
+        'Monetized the B2B vertical by launching a closed professional community: attracted 60+ key market players in the first 6 months, delivering ACV (annual fee) of ₽1.2M per member and achieving 96% Retention Rate via Community-Led Growth.'
+      ],
+      'global.core': {
+        'Strategy & Product': 'Ecosystem Building, B2B/B2C Product Strategy, Go-to-Market (GTM), Unit Economics (P&L, ROMI, Margin, ACV), JTBD, Design Thinking.',
+        'Community & Growth': 'Community-Led Growth (CLG), Organizational Design, Customer Journey (CJM), Retention Strategy (up to 96%), Hybrid Team Management.',
+        'Management & Ops': 'Cross-functional Leadership (18 FTE + 60 contractors), Stakeholder Management (C-level, GR/Gov), Agile, Theory of Constraints (ToC), TRIZ.'
+      },
+
+      'hh.date': 'June 2022 — Feb 2024',
+      'hh.role': 'Executive Advisor & Internal Community Consultant',
+      'hh.loc': 'Russia',
+      'hh.desc': 'Strategic OD consulting, HR function transformation and internal leaders community building at Russia\'s largest HR-tech company.',
+      'hh.bullets': [
+        'Designed and delivered a two-year organizational development program for 80+ HR directors and leaders: enabled the shift from operational to product and strategic thinking, turning HR into a true business partner.',
+        'Ensured transformation autonomy and sustainability: after the active consulting phase, the system kept evolving without external support, and HR teams independently launched 7 new internal products and improved eNPS — confirming the maturity of the practices introduced.',
+        'Ran 20+ strategic facilitations and Executive Coaching sessions with C-level and HR leaders: aligned operational tasks with business strategy and embedded a culture of horizontal collaboration and peer-to-peer learning.',
+        'Acted as methodological architect for the internal social network "Setka": designed interaction scenarios, knowledge-sharing mechanics and employee CJM for the core team of 5–8 product owners, ensuring a successful launch and scaling of Knowledge Sharing culture.',
+        'Scaled the successful transformation experience to the external market: packaged the case into a public article (VC.ru) and became a guest expert on a specialized podcast, strengthening hh.ru\'s HR brand and cementing thought-leader status in the T&D / OD community.'
+      ],
+      'hh.core': {
+        'Strategy & OD': 'Organizational Development (OD), HR Transformation, Change Management, Executive Coaching, Strategic Facilitation, Sustainable Organizational Change.',
+        'Community & Product': 'Internal Community Building, Product Thinking in HR, Knowledge Sharing Systems, Employee Experience (EX), CJM Design.',
+        'Learning Design': 'Leadership Development (80+ leaders), Peer-to-Peer Learning, Mindset & Skillset Transformation.'
+      },
+
+      'atom.date': 'Mar 2023 — Sep 2023',
+      'atom.role': 'Community Creator',
+      'atom.loc': 'Moscow',
+      'atom.desc': 'Built a creator ecosystem from scratch for the digital marketplace of a Russian urban electric vehicle (EV). Attracting and onboarding external creators, forming the community core and partnerships.',
+      'atom.bullets': [
+        'Designed and launched a creator ecosystem for the in-car digital marketplace: developed a creator attraction strategy, designed the onboarding funnel and formed a core community of 50 active members at the pre-launch stage.',
+        'Built a multi-level external contributor attraction funnel: attracted 20,000+ potential creators, converting 3,000 into registered members, 150 into active ones and 50 into long-term community members.',
+        'Built a system of strategic partnerships: negotiated with 60+ government organizations, universities and tech companies, driving creator inflow through educational programs and competitions.',
+        'Launched an activation system for creator attraction: ran 2 hackathons, generating 12 prototypes of in-car entertainment apps and user services.',
+        'Defined the marketplace content strategy: designed 7+ verticals (navigation, media, music, podcasts, entertainment, user apps) and launched monetization mechanics for creators.',
+        'Ensured ecosystem sustainability and autonomy: handed over all processes, funnels and partnerships to the internal team for operational management, ensuring a seamless transition and continued growth without external support.'
+      ],
+      'atom.core': {
+        'Creator Economy & Marketplace': 'Creator Relations, Creator Onboarding, Marketplace Strategy, Digital Platform Development, In-Car Entertainment, EV Ecosystem.',
+        'Ecosystem & Growth': 'Ecosystem Building, Funnel Optimization (20k → 50 core), Partner Management (60+ partners), Hackathons (12 prototypes), Innovation Programs.',
+        'Strategy & Ops': 'GR & Edu Partnerships, Content Strategy (7+ verticals), Community Lifecycle Management, Sustainable Ecosystem Design.'
+      },
+
+      'sber.date': 'Sep 2021 — Sep 2022',
+      'sber.role': 'Community Architect',
+      'sber.loc': 'Russia',
+      'sber.desc': 'Solving the expertise fragmentation problem: building the largest professional community of UX and CX researchers in Russia within the Sber ecosystem.',
+      'sber.bullets': [
+        'Built from scratch the largest professional UX/CX research community in Russia: mapped Sber\'s research landscape, identified and united 500+ researchers across business units and tribes, scaling the community to 1,500+ members in the first year.',
+        'Designed and deployed a knowledge-sharing system between teams: built an infrastructure for exchanging research practices, reduced research duplication and accelerated access to existing solutions by 26%, cutting expertise search time by 134 hours.',
+        'Co-developed a unified professional identity for researchers with HR: created career tracks, competency models, grade and KPI/OKR systems for UX/CX researchers, enabling 120 specialists to pass through the new tracks (hiring + re-accreditation) and increasing career growth transparency.',
+        'Organized and delivered 6 internal conferences and 1 major external event for the research community: built a best-practice exchange system, strengthened professional identity and created a platform for horizontal collaboration.',
+        'Built a large-scale partner network: attracted and integrated 120+ external partners from the Sber ecosystem and 20+ partners outside it (corporations, professional communities, market leaders), strengthening the community\'s expert brand and creating a hub for the research market.',
+        'Reduced research solution development time by 28% through knowledge-sharing practices, a best-practice repository and an internal expert network system, increasing research function efficiency.'
+      ],
+      'sber.core': {
+        'Research & Community': 'UX Research, CX Research, Research Operations, Professional Community Building (1500+ members), Expert Network, Knowledge Sharing Systems.',
+        'HR & OD': 'Career Path Development (120 specialists), Competency Model Design, Grade System, KPI/OKR Design, Performance Management, Role Definition.',
+        'Strategy & Branding': 'Employer Branding, External Relations (140+ partners), Conference Organization (6 internal + 1 external), Cross-functional Collaboration, Fintech Ecosystem.',
+        'Management': 'Large-scale Community Architecture, Stakeholder Management, Change Management, Research Infrastructure Design.'
+      },
+
+      'school.date': 'Mar 2021 — Sep 2021',
+      'school.role': 'Community Operations Lead',
+      'school.loc': 'Moscow · Kazan · Novosibirsk',
+      'school.desc': 'Led a distributed community function at Russia\'s largest programming school.',
+      'school.bullets': [
+        'Led a distributed team of 20 community managers and 300 volunteers across 3 campuses (Moscow, Kazan, Novosibirsk), supporting an educational ecosystem of 7,500+ participants (applicants and students).',
+        'Organized the launch of a new campus in Novosibirsk from scratch in 4.5 months: ran team hiring and onboarding, built operational processes and delivered 1,500 applicants at launch.',
+        'Carried out a full restructuring of 3 community circuits (student, volunteer, internal professional): reworked management processes, reduced team load and improved operational resilience.',
+        'Reduced community manager turnover to 30% per year through process optimization, workload redistribution and a support system, stabilizing the team.',
+        'Improved student academic performance from 60% to 64% (exam pass rate) over 7 months by optimizing support processes, automating performance tracking and introducing an early-warning system for problem areas.',
+        'Developed a partner ecosystem of 80+ B2B partners: attracted experts, launched student internship programs, secured additional funding and infrastructure support, strengthening the educational environment.'
+      ],
+      'school.core': {
+        'Education & Community Ops': 'Education Operations, Student Experience, Community Operations, Volunteer Management, Multi-campus Management, Regional Launch.',
+        'Strategy & OD': 'Organizational Restructuring, Change Management, Process Optimization, Operational Efficiency, Team Stabilization.',
+        'Partnerships & Growth': 'B2B Partnerships (80+), Stakeholder Management, Ecosystem Development, Internship Programs, Expert Network.'
+      },
+
+      'ikra.date': 'Sep 2018 — Mar 2021',
+      'ikra.role': 'Community Director',
+      'ikra.loc': 'Russia',
+      'ikra.desc': 'Community management at Russia\'s largest educational ecosystem in creative methodologies and innovation. Co-author of the CRAFT certified methodology community module.',
+      'ikra.bullets': [
+        '<strong style="color:var(--acid-y)">B2B:</strong> managed a portfolio of 200+ corporate clients (Sber, Cartier, Tinkoff, Megafon): grew average ticket by 10–18% by segment and increased repeat sales through the corporate clients community.',
+        '<strong style="color:var(--acid-g)">B2C:</strong> built an alumni community from scratch for 20,000+ graduates 10 years after the organization was founded: designed retention mechanics across generations of alumni, increased new member engagement and integrated them into the existing ecosystem.',
+        '<strong style="color:var(--acid-y)">Curator community & OD:</strong> formed a community of 80+ curators and teachers from scratch: reduced competition among experts and shifted the culture to a collaboration and co-creation model.',
+        '<strong style="color:var(--acid-g)">International projects:</strong> designed and delivered an international educational intensive for Mars in Istanbul: managed a program for 300+ participants and coordinated 100+ speakers, experts and organizers.',
+        '<strong style="color:var(--acid-y)">Author\'s programs & methodology:</strong> developed and delivered author\'s programs in Community Development, Human-Centered Business, Community Architecture: trained 6,000+ graduates. Co-author of the CRAFT certified methodology community module (Vasily Lebedev).'
+      ],
+      'ikra.core': {
+        'Business Methodologies': 'Agile, JTBD, Design Thinking, Customer Journey Map, Theory of Constraints, Service Design, Product Discovery.',
+        'Creative Methodologies': 'TRIZ, Lateral Thinking, Creative Problem Solving.',
+        'Community Methodologies': 'Community Lifecycle, Community-Led Growth, Peer Learning, Communities of Practice, Knowledge Sharing, Alumni Management.',
+        'Educational Approaches': 'Learning Experience Design, Cohort-Based Learning, Facilitation, Action Learning.',
+        'Authorship': 'Community Development, Human-Centered Business, Community Architecture, Organizational Communities, CRAFT Methodology (co-author).'
+      },
+
+      'city.date': 'Aug 2016 — Nov 2018',
+      'city.role': 'Digital & Community Lead',
+      'city.loc': 'Moscow',
+      'city.desc': 'Managed digital communications and local residential communities in developer projects. Coverage: 8 neighborhood clubs, 160+ operations staff, 200,000+ digital audience, 10,000–20,000 residents per club.',
+      'city.bullets': [
+        'Managed an ecosystem of 8 neighborhood clubs in residential quarters: coordinated 160+ operations staff and connected the developer, management company and 10,000–20,000 residents of each club.',
+        'Built a digital ecosystem for residential projects from scratch ("Rafinad", "Kraski Zhizni", "Hill-8" and others): designed communication strategies and built an SMM structure with 200,000+ user reach, shaping lifestyle positioning of residential spaces.',
+        'Built a full customer lifecycle for residential projects: managed communications at every stage (interest → purchase decision support → post-purchase engagement), retaining residents through community mechanics.',
+        'Built an operational coordination system between the developer, management companies and local partners: ensured seamless interaction of content and operational flows within the residential project ecosystem.',
+        'Developed local communities within residential complexes: launched a system of neighborhood activities and retained residents through community mechanics, increasing engagement and reducing churn.'
+      ],
+      'city.core': {
+        'Community & CX': 'Community Management, Customer Experience (CX), Customer Lifecycle, Retention Strategy, Local Community Building.',
+        'Digital & Communications': 'Digital Communications Strategy, SMM Strategy, Ecosystem Management, Lifestyle Positioning.',
+        'Operations & Stakeholders': 'Operational Coordination, Stakeholder Management, Service Design, Partner Management.',
+        'Real Estate': 'Real Estate Marketing, Residential Communities, Urban Development.'
+      },
+
+      'citi.date': 'May 2014 — Aug 2016',
+      'citi.role': 'Digital & Regional Growth Lead',
+      'citi.loc': 'Russia',
+      'citi.desc': 'Built and scaled a unified regional social media ecosystem for an FMCG brand from scratch. Growth without a marketing budget through organic and community mechanics.',
+      'citi.bullets': [
+        'Built a unified regional SMM ecosystem from scratch: merged fragmented regional communities into a single managed system and grew the audience from 1,000 to 80,000+ followers in 1 year (80x growth).',
+        'Reached an Engagement Rate of 0.57 (vs. market average 0.32 and entry baseline 0.11): increased audience engagement 5x through online communities, offline meetups and regional activations.',
+        'Grew revenue through social media channels from ₽1.5M to ₽20M per year (13x growth) with no marketing budget: built a growth system on organic and partnership mechanics.',
+        'Created a distributed network of local ambassadors and coordinators on a "hub-and-spoke" model: built a regional communications management system and consolidated the audience into a single community.',
+        'Developed and deployed a content strategy for the regional FMCG brand: optimized publishing structure, launched cross-regional communications and integrated online and offline channels into a unified retention system.',
+        'Organized a system of regional offline activations and mixed digital + offline campaigns: ran follower meetups, regional events and ensured a seamless audience transition between channels.'
+      ],
+      'citi.core': {
+        'Growth & Community': 'Community-Led Growth, Regional Marketing Strategy, Social Media Growth (80x), Engagement Strategy (5x), Organic Growth Strategy.',
+        'Operations & Architecture': 'Hub-and-Spoke Communication Model, Distributed Team Management, Lifecycle Marketing, Customer Engagement Systems.',
+        'Content & Events': 'Content Strategy, Event-driven Marketing, Influencer/Ambassador Model, Online-Offline Integration.',
+        'FMCG': 'Regional FMCG Marketing, Local Community Building, Brand Positioning.'
+      },
+
+      'communica.date': 'Apr 2012 — Apr 2014',
+      'communica.role': 'Account Group Head & Creative Lead',
+      'communica.loc': 'Moscow',
+      'communica.desc': 'Led an account group at a creative agency. Managed a team of 10, running up to 12 clients in parallel. Delivered 40+ full-cycle client projects.',
+      'communica.bullets': [
+        'Led an account group of 10 specialists while running up to 12 clients in parallel: delivered 40+ full-cycle projects (strategy → creative → production → digital → offline) and built an effective portfolio management system.',
+        'Delivered integrated 360° campaigns for major brands (MegaFon, federal campaigns): coordinated creative, SMM, production and event teams, ensuring seamless execution at agency pace and achieving festival recognition.',
+        'Designed and ran a large-scale festival campaign, Foursquare Summer Contribution, in Moscow: developed immersive/experiential mechanics, coordinated digital + offline activities and delivered high audience engagement and media reach.',
+        'Organized the launch of the Curling brand in Russia: built a presentation in partnership with the British Embassy, coordinated every stage from strategy to delivery and ensured a successful market entry.',
+        'Developed client relations and grew repeat business through long-term partnerships and award-driven campaigns, increasing client satisfaction and strengthening the agency\'s reputation.',
+        'Introduced a cross-functional coordination system between creative, production, digital and event teams: reduced approval time and improved project delivery quality through internal process optimization.'
+      ],
+      'communica.core': {
+        'Account & Project Leadership': 'Account Management (agency level), Cross-functional Team Leadership (10 people), Multi-client Management (12 concurrent), Portfolio Management (40+ projects).',
+        'Creative & Campaigns': '360° Campaign Management, Creative Strategy, Brand Activation, Integrated Marketing Communications, Award-driven Campaigns.',
+        'Events & Experiential': 'Event Marketing, Experiential Marketing, Immersive Campaigns, Festival Activations, Market Entry.',
+        'Client & Ops': 'Client Relationship Management, Production Management, Pitching & New Business Support, Agency Operations.'
+      },
+
+      'grand.date': 'July 2009 — Sep 2012',
+      'grand.role': 'Chief Editor & Content Community Lead',
+      'grand.loc': 'Moscow',
+      'grand.desc': 'Led the production of a corporate media magazine (offline + online) for a travel company. Managed an editorial team of 20. Worked with the early digital market and the first bloggers.',
+      'grand.bullets': [
+        'Led an editorial team of 20 specialists and delivered the full production cycle of the corporate magazine (offline + online): shaped a content strategy based on the company\'s business achievements and built a corporate storytelling culture.',
+        'Developed a partnership monetization system for the media channel: attracted advertising partners and launched integrations with external brands, building a sustainable advertising model and diversifying revenue sources.',
+        'Built work with the early digital market and the first bloggers (LiveJournal, digital influencers): integrated blogger communities into the company\'s communications strategy and formed the first digital brand presence channels.',
+        'Created a corporate storytelling system based on real cases from employees and top managers: designed "success story" mechanics and used media as an internal and external branding tool, strengthening corporate culture.',
+        'Optimized the editorial process and introduced a cross-functional coordination system between authors, editors and the call center: reduced production time and improved content quality.'
+      ],
+      'grand.core': {
+        'Media & Content': 'Editorial Management, Content Strategy, Media Production, Brand Journalism, Corporate Storytelling.',
+        'Early Digital & Community': 'Early Social Media Marketing (LiveJournal), Community-driven Storytelling, Blogger Relations, Digital Influencer Engagement.',
+        'Business & Partnerships': 'Partnership Development, Advertising Sales (media), Monetization Strategy, Cross-functional Team Leadership (20 people).'
+      }
+    }
+  };
+
+  function renderDynamic(lang){
+    const dict = translations[lang];
+    document.querySelectorAll('[data-i18n-list]').forEach(el=>{
+      const key = el.getAttribute('data-i18n-list');
+      const arr = dict[key];
+      if(!arr) return;
+      el.innerHTML = arr.map(t=>`<li>${t}</li>`).join('');
+    });
+    document.querySelectorAll('[data-i18n-core]').forEach(el=>{
+      const key = el.getAttribute('data-i18n-core');
+      const obj = dict[key];
+      if(!obj) return;
+      el.innerHTML = `
+        <div class="core-title">Core Competencies & Toolset</div>
+        <div class="core-grid">
+          ${Object.entries(obj).map(([h,p])=>`
+            <div class="core-group">
+              <h4>${h}</h4>
+              <p>${p}</p>
+            </div>
+          `).join('')}
+        </div>
+      `;
+    });
+  }
+
+  function applyLang(lang){
+    const dict = translations[lang];
+    document.querySelectorAll('[data-i18n]').forEach(el=>{
+      const key = el.getAttribute('data-i18n');
+      if(dict[key] !== undefined){
+        if(typeof dict[key] === 'string' && dict[key].includes('<')){
+          el.innerHTML = dict[key];
+        } else {
+          el.textContent = dict[key];
+        }
+      }
+    });
+    renderDynamic(lang);
+    document.documentElement.lang = lang;
+    document.querySelectorAll('.lang-toggle button').forEach(btn=>{
+      const isActive = btn.getAttribute('data-lang') === lang;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-pressed', isActive);
+    });
+    try { localStorage.setItem('lang', lang); } catch(e){}
+  }
+
+  document.querySelectorAll('.lang-toggle button').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      applyLang(btn.getAttribute('data-lang'));
+    });
+  });
+
+  let initialLang = 'ru';
+  try {
+    const saved = localStorage.getItem('lang');
+    if(saved === 'en' || saved === 'ru') initialLang = saved;
+  } catch(e){}
+  applyLang(initialLang);
+</script>
+
+</body>
+</html>
